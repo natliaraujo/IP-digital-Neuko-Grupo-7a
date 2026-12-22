@@ -6,4 +6,4 @@
 4. Aplique os [padrões de código e documentação](Code-and-Documentation.md) e registre a [evidência de teste](Tests-and-Behavior.md).
 5. Após o CI passar, colaboradores com acesso de escrita podem integrar a PR. Em mudanças que atravessam a fronteira RTL, coordene o contrato com Natália e Noboru, com Matheus nos impactos de verificação.
 
-Consulte o [guia completo de contribuição](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/blob/main/CONTRIBUTING.md) e o [fluxo de publicação da Wiki](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/blob/main/docs/WIKI_INDEX.md).
+Consulte o [guia completo de contribuição](https://github.com/natliaraujo/IPDigitalNeukoGrupo7a/blob/main/CONTRIBUTING.md) e o [fluxo de publicação da Wiki](https://github.com/natliaraujo/IPDigitalNeukoGrupo7a/blob/main/docs/WIKI_INDEX.md).

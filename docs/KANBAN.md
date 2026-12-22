@@ -1,6 +1,6 @@
 # Kanban e planejamento
 
-As visões de [Kanban](https://github.com/users/natliaraujo/projects/1/views/1), [linha do tempo](https://github.com/users/natliaraujo/projects/1/views/2), [aceites](https://github.com/users/natliaraujo/projects/1/views/3), [prontas](https://github.com/users/natliaraujo/projects/1/views/4), [em andamento](https://github.com/users/natliaraujo/projects/1/views/5) e [bloqueios](https://github.com/users/natliaraujo/projects/1/views/6) compartilham os mesmos cartões. Os [milestones](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/milestones) organizam os incrementos. As datas dos cartões mostram a janela de trabalho pretendida dentro do marco.
+As visões de [Kanban](https://github.com/users/natliaraujo/projects/1/views/1), [linha do tempo](https://github.com/users/natliaraujo/projects/1/views/2), [aceites](https://github.com/users/natliaraujo/projects/1/views/3), [prontas](https://github.com/users/natliaraujo/projects/1/views/4), [em andamento](https://github.com/users/natliaraujo/projects/1/views/5) e [bloqueios](https://github.com/users/natliaraujo/projects/1/views/6) compartilham os mesmos cartões. Os [milestones](https://github.com/natliaraujo/IPDigitalNeukoGrupo7a/milestones) organizam os incrementos. As datas dos cartões mostram a janela de trabalho pretendida dentro do marco.
 
 | Status | Uso |
 |---|---|
@@ -9,7 +9,7 @@ As visões de [Kanban](https://github.com/users/natliaraujo/projects/1/views/1),
 | In Progress | Uma pessoa conduz a execução. Limite sugerido de uma issue principal por pessoa, mais uma revisão em paralelo. |
 | In Review | PR ou evidência em revisão, com passos de reprodução. |
 | Blocked | Falta um pré-requisito obrigatório ou uma subissue para validar o aceite. Use a relação nativa ou a lista de subissues como referência. |
-| Done | Critérios comprovados e evidência vinculada na issue ou PR integrada. |
+| Done | A demonstração do cartão passou e o artefato pode ser reproduzido a partir da evidência vinculada na issue ou na PR. |
 
 ## Papéis dos cartões
 

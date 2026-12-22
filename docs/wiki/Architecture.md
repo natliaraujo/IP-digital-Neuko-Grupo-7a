@@ -24,5 +24,5 @@ Capturar → manter snapshot → consultar nós → validar → retry se permiti
 ## Ver também
 
 - [Interfaces RTL](RTL-Interfaces.md)
-- [Contrato em revisão](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/blob/main/docs/spec/PROTOCOL-DRAFT.md)
-- [Arquitetura completa versionada](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/blob/main/docs/ARCHITECTURE.md)
+- [Contrato em revisão](https://github.com/natliaraujo/IPDigitalNeukoGrupo7a/blob/main/docs/spec/PROTOCOL-DRAFT.md)
+- [Arquitetura completa versionada](https://github.com/natliaraujo/IPDigitalNeukoGrupo7a/blob/main/docs/ARCHITECTURE.md)

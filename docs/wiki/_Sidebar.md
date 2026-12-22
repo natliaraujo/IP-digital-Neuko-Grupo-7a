@@ -1,4 +1,4 @@
-**IP digital - Neuko - Grupo 7a**
+**IP digital Neuko Grupo 7a**
 
 - [Início](Home.md)
 - [Ambiente de desenvolvimento](Development-Setup.md)
@@ -24,8 +24,8 @@
 - [Issues e dependências](Issues-and-Dependencies.md)
 - [Equipe](Team.md)
 - [Roadmap](Roadmap.md)
-- [Issues](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/issues)
+- [Issues](https://github.com/natliaraujo/IPDigitalNeukoGrupo7a/issues)
 - [Kanban](https://github.com/users/natliaraujo/projects/1/views/1)
 - [Linha do tempo](https://github.com/users/natliaraujo/projects/1/views/2)
-- [Milestones](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/milestones)
-- [CI](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/actions)
+- [Milestones](https://github.com/natliaraujo/IPDigitalNeukoGrupo7a/milestones)
+- [CI](https://github.com/natliaraujo/IPDigitalNeukoGrupo7a/actions)

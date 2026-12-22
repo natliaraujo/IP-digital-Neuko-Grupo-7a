@@ -8,4 +8,4 @@
 6. Regressão funcional reproduzível e relatório de assertions/cobertura conforme ferramentas disponíveis.
 7. DFT/PHY apresentam relatórios dos estágios efetivamente executados; sem alegar signoff/GDS fabricável sem condições técnicas.
 
-Revise o [mapa B01–B09](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/blob/main/docs/spec/BEHAVIOR.md) para identificar estímulos e resultados observáveis. A [estratégia de verificação](Verification.md) orienta quais casos entram em vetor, teste isolado ou regressão integrada.
+Revise o [mapa B01–B09](https://github.com/natliaraujo/IPDigitalNeukoGrupo7a/blob/main/docs/spec/BEHAVIOR.md) para identificar estímulos e resultados observáveis. A [estratégia de verificação](Verification.md) orienta quais casos entram em vetor, teste isolado ou regressão integrada.
