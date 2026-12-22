@@ -34,3 +34,15 @@ Não implementar suposições como padrão normativo. Caso seja necessário prot
 ## Proposta em revisão
 
 Use o [contrato de trabalho](PROTOCOL-DRAFT.md) como ponto de partida comum para simulação e revisão de D01–D08 e D11. D09 tem C/C++ portátil como ponto de partida e depende da definição da API com verificação e firmware. D10 depende dos recursos do CI Expert e da revisão de reset/testabilidade. Registre quem reviu a decisão, em que evidência se baseou e quais mudanças passam a ser normativas.
+
+### Rastreio das hipóteses da bancada I00
+
+O registro abaixo referencia a proposta entregue em [#1](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/issues/1). Todas as decisões permanecem pendentes de aprovação; as evidências separam comportamento exercitado em bancada de parâmetros e interfaces que ainda precisam de revisão.
+
+| Decisões | Hipótese ou evidência da revisão `I00-bancada-1` | Confirmação técnica esperada |
+|---|---|---|
+| D01, D04, D08 | Os dois perfis, sequência de 32 bits no quadro de simulação e captura no evento comum. Reset, releitura e bordas de overrun têm [bancadas do endpoint](../../rtl/endpoint/README.md). | Natália e Noboru revisam o uso da sequência no endpoint e no concentrador; Giulio encaminha a referência de hardware. |
+| D02, D03, D05 | [Enlace lógico e campos](PROTOCOL-DRAFT.md) e vetores de quadro com ordem MSB primeiro e CRC documentado. | Natália e Noboru revisam interoperabilidade; Matheus confere vetores; Giulio valida a hipótese de enable e turnaround. |
+| D06, D11 | [Orçamento](WINDOW-DRAFT.md) com 500/250 SPS, reserva de um retry global, timeout por slot e casos que excedem a janela. | Giulio e Noboru revisam limites; #14 mede a integração antes do aceite temporal. |
+| D07 | Metadados mínimos sob demanda e admissão após EEG no saldo calculado. | Natália e Noboru revisam campos e controle; #38 produz evidência integrada. |
+| D09, D10 | Saída lógica com pulso na [bancada de integração](INTEGRATION-DRAFT.md) e reset comum em simulação. | Matheus e RTL revisam interface com o consumidor; Janara e Giulio revisam reset e fluxo acadêmico. |
