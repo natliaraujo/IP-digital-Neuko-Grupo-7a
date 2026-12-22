@@ -17,3 +17,8 @@ jobs:
           test -s docs/spec/DECISIONS.md
           test -s docs/ROADMAP.md
           test -s docs/TEAM.md
+          test -s docs/spec/BEHAVIOR.md
+          test -s docs/spec/PROTOCOL-DRAFT.md
+          test -s docs/wiki/Home.md
+          test -s docs/wiki/_Sidebar.md
+          bash -n scripts/publish-wiki.sh

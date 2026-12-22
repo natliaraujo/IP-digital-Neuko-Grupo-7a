@@ -22,12 +22,12 @@ A pasta padrão indicada para este projeto:
 ```bash
 mkdir -p /home/natalia/Projetos
 cd /home/natalia/Projetos
-git clone https://github.com/<OWNER>/Neuko.git
+git clone https://github.com/natliaraujo/Neuko.git
 cd /home/natalia/Projetos/Neuko
 code .
 ```
 
-Substitua `<OWNER>` pelo proprietário real após criar o repositório. Não use o caminho CApp para este projeto.
+Para enviar PRs, faça um fork e clone o fork conforme o [guia de contribuição](../CONTRIBUTING.md). O clone acima serve para consultar e reproduzir a versão pública.
 
 ## Verificação inicial
 
@@ -36,6 +36,8 @@ cd /home/natalia/Projetos/Neuko
 git status --short
 find . -maxdepth 3 -type f | sort
 ```
+
+A [checagem do GitHub](https://github.com/natliaraujo/Neuko/actions) cobre a presença dos documentos e valida a sintaxe do script de publicação da Wiki. A [issue de ambiente](https://github.com/natliaraujo/Neuko/issues/2) acompanha os comandos de lint, simulação e modelo que virão com os primeiros alvos compiláveis.
 
 ## Codex no VS Code
 
