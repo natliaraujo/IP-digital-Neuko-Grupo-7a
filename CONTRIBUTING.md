@@ -1,4 +1,4 @@
-# Contribuindo com o IP digital - Neuko Grupo - 7a
+# Contribuindo com o IP digital - Neuko - Grupo 7a
 
 Comece pelo [ambiente de desenvolvimento](docs/SETUP.md), [contrato em revisão](docs/spec/PROTOCOL-DRAFT.md) e [Kanban](docs/KANBAN.md). Use as [issues](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/issues) para escolher trabalho com critério de conclusão explícito. Registre na issue a intenção de contribuir e a trilha com quem precisa alinhar a mudança.
 

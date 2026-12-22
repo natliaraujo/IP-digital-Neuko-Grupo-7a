@@ -1,4 +1,4 @@
-# IP digital - Neuko Grupo - 7a
+# IP digital - Neuko - Grupo 7a
 
 IP digital parametrizável para aquisição serial endereçada de EEG em até 64 canais.
 
