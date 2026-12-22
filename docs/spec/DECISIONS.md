@@ -4,7 +4,7 @@ Status inicial de todos os itens: **PENDENTE DE APROVAÇÃO**. Registrar respons
 
 | ID | Decisão pendente | Proposta do documento para discussão | Impacto |
 |---|---|---|---|
-| D01 | Perfil de referência | Priorizar até 4 nós × 16 canais; manter 8 × 8 parametrizado e coberto. Confirmar com Neuko. | Parâmetros, testes, firmware e síntese. |
+| D01 | Perfil de referência | Priorizar até 4 nós × 16 canais; manter 8 × 8 parametrizado e coberto. Confirmar com a empresa parceira. | Parâmetros, testes, firmware e síntese. |
 | D02 | Topologia/temporização do enlace e relação 2,048 MHz, serial e `link_ce` | Regra única de transferência por ciclo/enable; medir ida/volta por nó. | Divisor, framing, budget e interface. |
 | D03 | Formato do quadro: sync, larguras, ordem bits/bytes, quantidade | Campos mínimos: versão, tipo, endereço, contador, dados, auxiliares e CRC. | Pacote comum, encoder/decoder e RTL. |
 | D04 | Contador: largura, reset, rollover e comparação entre nós | Monotônico comum; 32 bits é ponto de partida sugerido, sujeito a validação. | Snapshot, sequência e testes. |

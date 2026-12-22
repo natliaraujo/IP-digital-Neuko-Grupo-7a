@@ -5,15 +5,15 @@
 Em Arch Linux, instale Git, compilador C/C++, Python e simuladores conforme a trilha. As ferramentas sugeridas para RTL são Icarus Verilog ou Verilator para simular, GTKWave para analisar formas de onda e Yosys para síntese exploratória. PDK, bibliotecas e licenças do curso pertencem ao ambiente de DFT/PHY.
 
 ```bash
-git clone https://github.com/natliaraujo/Neuko.git
-cd Neuko
+git clone https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a.git
+cd IP-digital-Neuko-Grupo-7a
 git status --short
 python3 --version
 gcc --version
 iverilog -V
 ```
 
-Para enviar uma contribuição, clone seu fork e siga [Como contribuir](Contributing.md). A [issue #2](https://github.com/natliaraujo/Neuko/issues/2) acompanha a padronização dos comandos de lint, simulação e modelo. A [página de Actions](https://github.com/natliaraujo/Neuko/actions) mostra as checagens já configuradas.
+Para enviar uma contribuição, clone seu fork e siga [Como contribuir](Contributing.md). A [issue #2](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/issues/2) acompanha a padronização dos comandos de lint, simulação e modelo. A [página de Actions](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/actions) mostra as checagens já configuradas.
 
 ## Onde trabalhar
 
@@ -24,4 +24,4 @@ Para enviar uma contribuição, clone seu fork e siga [Como contribuir](Contribu
 | Testabilidade, síntese e temporização | `dft/`, `synth/`, `constraints/`, `physical/` |
 | Especificação, decisões e guias | `docs/spec/`, `docs/wiki/` |
 
-[Instruções completas de setup](https://github.com/natliaraujo/Neuko/blob/main/docs/SETUP.md) · [Equipe e revisores](Team.md)
+[Instruções completas de setup](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/blob/main/docs/SETUP.md) · [Equipe e revisores](Team.md)

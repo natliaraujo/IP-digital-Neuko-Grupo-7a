@@ -9,6 +9,6 @@
 
 ## Organização e revisão
 
-Descreva perto da interface a borda, o significado de validade, o comportamento em reset e os parâmetros. Use stubs para verificar o resultado de um bloco antes que o vizinho esteja pronto. A PR que muda framing, configuração comum ou handshake inclui a revisão dos dois responsáveis RTL e o efeito sobre o decoder independente.
+Descreva perto da interface a borda, o significado de validade, o comportamento em reset e os parâmetros. Use stubs para verificar o resultado de um bloco antes que o vizinho esteja pronto. Para mudanças de framing, configuração comum ou handshake, alinhe a interface com os responsáveis pelo RTL e registre na PR o efeito sobre o decoder independente.
 
-Atualize [DECISIONS.md](https://github.com/natliaraujo/Neuko/blob/main/docs/spec/DECISIONS.md) quando uma hipótese virar decisão aprovada. Use [ARCHITECTURE.md](https://github.com/natliaraujo/Neuko/blob/main/docs/ARCHITECTURE.md) para fronteiras e [BEHAVIOR.md](https://github.com/natliaraujo/Neuko/blob/main/docs/spec/BEHAVIOR.md) para resultados observáveis. Mantenha nesta Wiki o percurso de contribuição e os links para as fontes versionadas.
+Atualize [DECISIONS.md](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/blob/main/docs/spec/DECISIONS.md) quando uma hipótese virar decisão aprovada. Use [ARCHITECTURE.md](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/blob/main/docs/ARCHITECTURE.md) para fronteiras e [BEHAVIOR.md](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/blob/main/docs/spec/BEHAVIOR.md) para resultados observáveis. Mantenha nesta Wiki o percurso de contribuição e os links para as fontes versionadas.

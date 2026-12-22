@@ -4,7 +4,7 @@
 
 A fonte externa apresenta palavras de 24 bits coerentes no evento comum. Cada nó aceita somente o endereço configurado, registra a entrada num snapshot único e mantém sequência, canais, auxiliares e flags na mesma janela. Uma leitura de EEG pode ser repetida até o próximo evento; metadados ficam em um comando separado.
 
-Quando chega uma captura enquanto a amostra anterior válida ainda está pendente, o nó sinaliza overrun. Um quadro interrompido deve terminar antes de o snapshot mudar. A borda coincidente com o último bit tem uma regra explícita de prioridade na [proposta de contrato](https://github.com/natliaraujo/Neuko/blob/main/docs/spec/PROTOCOL-DRAFT.md).
+Quando chega uma captura enquanto a amostra anterior válida ainda está pendente, o nó sinaliza overrun. Um quadro interrompido deve terminar antes de o snapshot mudar. A borda coincidente com o último bit tem uma regra explícita de prioridade na [proposta de contrato](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/blob/main/docs/spec/PROTOCOL-DRAFT.md).
 
 ## Concentrador
 

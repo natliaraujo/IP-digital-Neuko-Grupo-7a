@@ -1,16 +1,16 @@
-# Contribuindo com o Neuko
+# Contribuindo com o IP digital - Neuko - Grupo 7a
 
-Comece pelo [ambiente de desenvolvimento](docs/SETUP.md), [contrato em revisão](docs/spec/PROTOCOL-DRAFT.md) e [Kanban](docs/KANBAN.md). Use as [issues](https://github.com/natliaraujo/Neuko/issues) para escolher trabalho com critério de conclusão explícito. Registre na issue a intenção de contribuir e a trilha com quem precisa alinhar a mudança.
+Comece pelo [ambiente de desenvolvimento](docs/SETUP.md), [contrato em revisão](docs/spec/PROTOCOL-DRAFT.md) e [Kanban](docs/KANBAN.md). Use as [issues](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/issues) para escolher trabalho com critério de conclusão explícito. Registre na issue a intenção de contribuir e a trilha com quem precisa alinhar a mudança.
 
 ## Fork, branch e commits
 
-1. Faça um fork do repositório público e clone o seu fork.
+1. Quem tem acesso de escrita pode criar a branch no repositório. Para contribuir pelo fluxo público, faça um fork e clone o seu fork.
 2. Adicione o repositório original como `upstream` e traga `upstream/main` antes de abrir a branch.
 3. Use `feat/<issue>-<slug>`, `fix/<issue>-<slug>`, `test/<issue>-<slug>` ou `docs/<issue>-<slug>`.
 4. Faça commits pequenos. Use Conventional Commits, por exemplo `feat(endpoint): registrar snapshot`, `test(protocol): cobrir CRC inválido` ou `docs(spec): registrar política de captura`.
 
 ```bash
-git remote add upstream https://github.com/natliaraujo/Neuko.git
+git remote add upstream https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a.git
 git fetch upstream
 git switch -c docs/1-contrato upstream/main
 ```
@@ -23,7 +23,7 @@ Registre um bloqueio nativo no GitHub quando a issue consumidora precisar de uma
 
 ## Pull requests
 
-Abra a PR para `natliaraujo/Neuko:main` a partir do seu fork. Relacione a issue com `Closes #N` quando a PR cumprir todos os critérios. Inclua objetivo, escopo, decisões usadas, comandos e evidências. Peça a revisão de outra pessoa da trilha. Mudanças em `rtl/common`, formato serial ou interfaces topo precisam de revisão de Natália e Noboru, com Matheus nos impactos de verificação.
+Abra a PR para `natliaraujo/IP-digital-Neuko-Grupo-7a:main` a partir da sua branch. Relacione a issue com `Closes #N` quando a PR cumprir todos os critérios. Inclua objetivo, escopo, decisões usadas, comandos e evidências. Qualquer colaborador com acesso de escrita pode fazer o merge após o CI passar. A revisão humana é opcional. Para mudanças em `rtl/common`, no formato serial ou nas interfaces de topo, consulte Natália e Noboru no alinhamento técnico e Matheus sobre impactos na verificação.
 
 Leia o [registro D01–D11](docs/spec/DECISIONS.md) para distinguir parâmetros de trabalho de decisões aprovadas. Mantenha hipóteses de protótipo identificadas e parametrizadas. Documente como reproduzir os testes disponíveis. Use o [mapa de comportamento](docs/spec/BEHAVIOR.md) para citar o cenário validado. Deixe a automação funcional junto da entrega que ela verifica.
 

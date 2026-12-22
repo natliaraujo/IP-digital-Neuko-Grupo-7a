@@ -33,10 +33,10 @@
 ## Contrato compartilhado RTL (Noboru + Natália)
 - `rtl/common`: parâmetros, tipos/constantes de quadro e definições de interface acordadas.
 - Interfaces do endpoint e concentrador, integração e revisão cruzada.
-- Nenhum dos dois altera isoladamente o contrato compartilhado sem PR e aprovação do outro.
+- Mudanças no contrato compartilhado passam por PR, com impactos de interoperabilidade registrados e discutidos entre as trilhas envolvidas.
 
 ## Política de integração
 - Módulos por responsável em branches independentes.
 - Contrato comum aprovado antes de integração funcional.
-- PR exige teste/revisão por outro integrante; integração funcional deve ser exercitada no nível multi-nó.
+- Colaboradores com acesso de escrita podem integrar PRs após o CI passar, com revisão humana opcional. A integração funcional deve ser exercitada no nível multi-nó.
 - Atribuição de issues no GitHub depende dos usernames reais de cada membro. Não inventar logins: o líder ou mantenedor deve confirmar os perfis antes de assign.

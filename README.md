@@ -1,4 +1,4 @@
-# IP digital - Neuko
+# IP digital - Neuko - Grupo 7a
 
 IP digital parametrizável para aquisição serial endereçada de EEG em até 64 canais.
 
@@ -8,7 +8,7 @@ Repositório de desenvolvimento do CI Expert 2026/2027. O concentrador consulta 
 
 ## Colabore pelo GitHub
 
-**[Issues](https://github.com/natliaraujo/Neuko/issues)** · **[Kanban e Roadmap](https://github.com/users/natliaraujo/projects/1)** · **[Milestones](https://github.com/natliaraujo/Neuko/milestones)** · **[Wiki](https://github.com/natliaraujo/Neuko/wiki)** · **[Contribuição](CONTRIBUTING.md)**
+**[Issues](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/issues)** · **[Kanban e Roadmap](https://github.com/users/natliaraujo/projects/1)** · **[Milestones](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/milestones)** · **[Wiki](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/wiki)** · **[Contribuição](CONTRIBUTING.md)**
 
 O [contrato de trabalho](docs/spec/PROTOCOL-DRAFT.md) detalha a configuração proposta para simulação. Os [cenários de aceite](docs/spec/BEHAVIOR.md) orientam implementação, testes e revisão nos dois perfis. Consulte as [entregas funcionais](docs/ROADMAP.md) e escolha um recorte pronto no [backlog](docs/ISSUES_BACKLOG.md). Abra a PR a partir de um fork.
 
@@ -16,7 +16,7 @@ O [contrato de trabalho](docs/spec/PROTOCOL-DRAFT.md) detalha a configuração p
 
 **Entrega final:** 28/02/2027. O pacote deve conter especificação v1, modelo de referência reutilizável pelo firmware, RTL parametrizável, regressão reproduzível, assertions/cobertura e relatórios DFT/PHY compatíveis com os recursos do CI Expert.
 
-O MVP é a coleta endereçada multi-nó. O chip único integrando conversores e concentrador é evolução futura da Neuko.
+O MVP é a coleta endereçada multi-nó. O chip único integrando conversores e concentrador é evolução futura da empresa parceira.
 
 ## Perfis funcionais
 
@@ -77,11 +77,11 @@ O repositório começa como **bootstrap**: documentação e contratos primeiro, 
 
 ## Fluxo de trabalho
 
-1. Escolher uma issue do GitHub e atribuir responsável.
+1. Escolher uma issue do GitHub e alinhar a responsabilidade com a trilha.
 2. Criar branch `feat/<issue>-<slug>`, `fix/...`, `docs/...` ou `test/...`.
 3. Implementar com teste correspondente; não misturar responsabilidades independentes.
 4. Abrir PR vinculada à issue (`Closes #N`), incluir como validar e evidências.
-5. Revisão cruzada, CI verde e integração em `main`.
+5. Após o CI passar, qualquer colaborador com acesso de escrita pode integrar a PR em `main` sem aprovação obrigatória.
 
 Ver [`CONTRIBUTING.md`](CONTRIBUTING.md), [`docs/ROADMAP.md`](docs/ROADMAP.md), [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) e [`docs/TEAM.md`](docs/TEAM.md).
 
