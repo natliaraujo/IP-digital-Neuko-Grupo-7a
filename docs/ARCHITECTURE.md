@@ -76,6 +76,7 @@ Use o contrato em revisão para combinar testes isolados com os percursos de ace
 |---|---|---|
 | Fonte síncrona → snapshot | Bundle coerente de canais, auxiliares e validade no evento comum, com sequência observável. | Variar canais e status por evento, forçar entrada inválida e injetar conclusão de TX. |
 | Parser de consulta → resposta do endpoint | Pedido validado para o endereço do nó. O TX usa o snapshot estável que pertence à janela. | Testar parser com estímulo serial e TX com pedido interno e snapshot sintéticos. |
+| Agenda do concentrador → emissor de consultas | Pedido lógico com endereço e comando. O emissor sinaliza aceitação e fim de TX no slot. | Estimular a agenda com um emissor simulado e testar bytes, CRC e bits do emissor com pedidos lógicos sintéticos. |
 | Enlace digital → parser de resposta do concentrador | Bits no enable acordado, seguidos de uma resposta decodificada ou rejeição explícita. | Usar vetores independentes e validar um endpoint real com um parser real antes do teste multi-nó. |
 | Validação e janela → agregação | Dado aceito com endereço, sequência, canais e status. Erros permanecem observáveis mesmo quando uma releitura recupera o dado. | Injetar respostas aceitas, inválidas ou ausentes e conferir a saída por posição, nos dois perfis. |
 | Fim da coleta → admissão de metadados | Resultado terminal da coleta e saldo até a próxima janela, incluindo a guarda. | Simular estados de fim e prazos antes de ligar a requisição ao endpoint. |

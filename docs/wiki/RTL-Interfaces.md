@@ -8,7 +8,7 @@ Quando chega uma captura enquanto a amostra anterior válida ainda está pendent
 
 ## Concentrador
 
-O agendador percorre endereços estáticos em slots limitados. O parser verifica formato, versão, endereço, CRC e continuidade antes de aceitar os dados. A agregação publica validade por nó, sequência, status por conversor e flags. Um timeout deixa o nó ou o conjunto observavelmente incompleto. O concentrador consulta metadados apenas no saldo temporal depois da coleta.
+O agendador percorre endereços estáticos em slots limitados e pede ao emissor que serialize cada consulta. A agenda usa eventos de aceitação e fim de TX; o emissor recebe endereço e comando e pode ser verificado por vetores próprios. O parser verifica formato, versão, endereço, CRC e continuidade antes de aceitar os dados. A agregação publica validade por nó, sequência, status por conversor e flags. Um timeout deixa o nó ou o conjunto observavelmente incompleto. O concentrador consulta metadados apenas no saldo temporal depois da coleta.
 
 ## Integração
 
