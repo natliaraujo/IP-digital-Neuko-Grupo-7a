@@ -10,7 +10,7 @@ As [issues públicas](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/i
 | [Aceite](https://github.com/users/natliaraujo/projects/1/views/3) | Cartões de demonstração funcional, regressão integrada e entrega, com critérios ponta a ponta. |
 | [Bloqueios](https://github.com/users/natliaraujo/projects/1/views/6) | Tarefas à espera de um artefato, interface ou evidência, e aceites com subissues abertas. |
 | [Endpoint](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/issues?q=is%3Aissue%20is%3Aopen%20label%3Aendpoint) e [concentrador](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/issues?q=is%3Aissue%20is%3Aopen%20label%3Aconcentrador) | Snapshot, troca serial, agenda, validação, agregação e recuperação. |
-| [Verificação](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/issues?q=is%3Aissue%20is%3Aopen%20label%3Averification), [DFT](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/issues?q=is%3Aissue%20is%3Aopen%20label%3Adft) e [PHY](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/issues?q=is%3Aissue%20is%3Aopen%20label%3Aphy) | Vetores, modelo, regressão, requisitos de testabilidade, orçamento e evidências acadêmicas. |
+| [RTL](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/issues?q=is%3Aissue%20is%3Aopen%20label%3ARTL), [VER](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/issues?q=is%3Aissue%20is%3Aopen%20label%3AVER), [DFT](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/issues?q=is%3Aissue%20is%3Aopen%20label%3ADFT) e [PHY](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/issues?q=is%3Aissue%20is%3Aopen%20label%3APHY) | Filas por trilha. A descrição da issue indica quem conduz as entregas compartilhadas. |
 
 ## O que fechar significa
 
@@ -21,7 +21,8 @@ Use a issue para localizar a execução na PR e o [roadmap](ROADMAP.md) para ide
 ## Como rotular
 
 - Use `feature`, `documentation`, `architecture`, `environment`, `development`, `ci-cd`, `automation` ou `quality` para caracterizar o trabalho.
-- Use `endpoint`, `concentrador`, `protocol`, `integration`, `verification`, `firmware`, `timing`, `phy` e `dft` para indicar a área pertinente.
+- Use `RTL` para Natália e Noboru, `VER` para Matheus, `DFT` para Janara e `PHY` para Giulio. Combine rótulos de trilha quando houver entregas conjuntas.
+- Use `endpoint`, `concentrador`, `protocol`, `integration`, `verification`, `firmware` e `timing` para indicar o assunto da issue.
 - Use `mvp` para compromissos da primeira entrega e `good first issue` quando a tarefa tem artefato pequeno, instruções e conferência acessíveis.
 - Use o Project para prioridade, status e planejamento do cartão. As labels ajudam a descobrir assuntos na lista de issues.
 
