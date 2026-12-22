@@ -20,3 +20,9 @@ MVP em um único domínio síncrono; clock fornecido externamente ao IP. 2,048 M
 ## Ciclo
 
 Capturar → manter snapshot → consultar nós → validar → retry se permitido → agregar → consultar metadados se houver saldo temporal.
+
+## Ver também
+
+- [Interfaces RTL](RTL-Interfaces.md)
+- [Contrato em revisão](https://github.com/natliaraujo/Neuko/blob/main/docs/spec/PROTOCOL-DRAFT.md)
+- [Arquitetura completa versionada](https://github.com/natliaraujo/Neuko/blob/main/docs/ARCHITECTURE.md)

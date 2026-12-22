@@ -1,23 +1,11 @@
-# Índice da Wiki GitHub
+# Organização e publicação da Wiki
 
-Criar as páginas abaixo na Wiki, mantendo os documentos-fonte versionados em `docs/`:
+A [Wiki pública](https://github.com/natliaraujo/Neuko/wiki) é a porta de entrada para ambiente, contribuição, arquitetura, comportamento, verificação, DFT e planejamento. Sua fonte editável fica em [docs/wiki/](wiki/Home.md). O contrato, requisitos, decisões e cenários são versionados em `docs/spec/`.
 
-1. **Home** — objetivo, MVP, status, links para roadmap/kanban.
-2. **Visão geral e contexto** — mudança do escopo de nó isolado para concentrador multi-nó.
-3. **Arquitetura do sistema** — endpoint, enlace, concentrador, firmware e sequência de aquisição.
-4. **Perfis de hardware** — Perfil A placa e Perfil B conversor, mapeamento 64 canais.
-5. **Especificação do protocolo v1** — quadro, campos, codificação e CRC (após decisões).
-6. **Requisitos e critérios de aceite** — RF-01 a RF-11 e comportamento de falhas.
-7. **RTL — endpoint** — módulo, snapshot, TX e interfaces.
-8. **RTL — concentrador** — scheduler, parser, validação e agregação.
-9. **Modelo de referência** — API C/C++, encoder/decoder e firmware.
-10. **Verificação** — estratégia, scoreboard, assertions, cenários e cobertura.
-11. **DFT** — scan, test mode, ATPG e limites do fluxo.
-12. **PHY e temporização** — clocks, link enable, SDC, budget e relatórios.
-13. **Equipe e responsabilidades** — ownership, revisão cruzada e contatos GitHub.
-14. **Roadmap e marcos** — fases até 28/02/2027.
-15. **Decisões e atas** — D01–D11, status, aprovadores e histórico.
-16. **Setup e contribuição** — Arch, ferramentas, VS Code/Codex, branches, commits e PR.
-17. **Demonstração e entrega** — como reproduzir o MVP e consultar artefatos.
+## Como atualizar
 
-As páginas iniciais já estão preparadas em `docs/wiki/` (`Home.md`, `_Sidebar.md` e as páginas de arquitetura, perfis, requisitos, decisões, equipe, roadmap, setup e critérios de aceite). Elas podem ser copiadas para a Wiki do GitHub quando ela for habilitada.
+1. Edite as fontes em `docs/wiki/` e atualize a barra lateral `_Sidebar.md` se adicionar uma página. Use links relativos com `.md` entre páginas e URLs para documentos do repositório.
+2. Abra a PR com as alterações de documentação junto do recorte correspondente. Depois de integrar na `main`, um mantenedor pode publicar a partir de uma cópia atualizada do repositório.
+3. Execute `bash scripts/publish-wiki.sh` na raiz. O script publica as páginas revisadas em `HEAD` de `main`, converte links de navegação para o formato da Wiki e preserva o histórico Git da Wiki.
+
+O GitHub precisa de uma página inicial já publicada para disponibilizar o remoto da Wiki. Se houver páginas antigas mantidas diretamente na interface, revise possíveis renomeações e remoções no clone da Wiki.

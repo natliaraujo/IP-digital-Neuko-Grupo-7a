@@ -1,18 +1,26 @@
 ---
-name: Task / feature
-about: Trabalho técnico do roadmap
-labels: task
+name: Tarefa técnica ou funcional
+about: Propor um recorte de implementação, documentação, verificação ou entrega
 ---
 
 ## Objetivo
 
-## Requisitos relacionados
+<!-- Qual resultado observável esta issue entrega? -->
 
-## Responsável / trilha
+## Escopo
 
-## Dependências e decisões pendentes
+<!-- Quais módulos, interfaces e comportamentos entram neste recorte? -->
 
-## Critérios de aceite
-- [ ]
+## Critérios de conclusão
 
-## Testes / evidências esperadas
+- [ ] Descreva o comportamento testável e a evidência correspondente.
+
+## Rastreabilidade e entrega
+
+- Requisitos, decisões ou cenários
+- Trilha e pessoas para revisão
+- Incremento
+
+## Relações
+
+<!-- Liste os pré-requisitos por número ou URL e indique a dependência no GitHub. -->

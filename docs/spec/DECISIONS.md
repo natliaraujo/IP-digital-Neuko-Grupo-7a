@@ -30,3 +30,7 @@ Arquivos/issues afetados:
 ``` 
 
 Não implementar suposições como padrão normativo. Caso seja necessário prototipar antes da aprovação, marcar explicitamente como hipótese local e mantê-la parametrizada.
+
+## Proposta em revisão
+
+Use o [contrato de trabalho](PROTOCOL-DRAFT.md) como ponto de partida comum para simulação e revisão de D01–D08 e D11. D09 tem C/C++ portátil como ponto de partida e depende da definição da API com verificação e firmware. D10 depende dos recursos do CI Expert e da revisão de reset/testabilidade. Registre quem reviu a decisão, em que evidência se baseou e quais mudanças passam a ser normativas.

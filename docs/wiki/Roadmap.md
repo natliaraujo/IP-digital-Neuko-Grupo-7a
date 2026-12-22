@@ -1,14 +1,13 @@
-# Roadmap até 28/02/2027
+# Roadmap e Kanban
 
-Referência de atualização: 21/12/2026.
+Use o [GitHub Project](https://github.com/users/natliaraujo/projects/1) para consultar status, datas e bloqueios nos mesmos cartões. O [roadmap versionado](https://github.com/natliaraujo/Neuko/blob/main/docs/ROADMAP.md) explica os critérios de passagem.
 
-| Período | Foco | Saída |
-|---|---|---|
-| 07–20/12 (passado) | requisitos v1, pacote comum, modelo e esqueletos RTL | conferir estado real; não presumir conclusão |
-| 21/12–03/01 | módulos independentes e recuperação de pendências | módulos com testes básicos |
-| 04–17/01 | integração nominal multi-nó | ponta a ponta simulado e budget medido |
-| 18–31/01 | robustez e dois perfis | erros cobertos, até 64 canais |
-| 01–14/02 | congelar MVP, regressão, DFT/PHY inicial | baseline estável |
-| 15–28/02 | correções, STA, demonstração e docs | pacote final |
+| Incremento | Resultado |
+|---|---|
+| I00 · até 03/01 | Contrato, vetores iniciais e preparação compartilhada. |
+| I01 · até 17/01 | Coleta nominal reproduzível nos dois perfis. |
+| I02 · até 31/01 | Erros explícitos, retry, regressão e orçamento medido. |
+| I03 · até 14/02 | MVP congelado com evidências técnicas e acadêmicas. |
+| I04 · até 28/02 | Pacote e demonstração finais reproduzíveis. |
 
-Cortes permitidos em atraso: periodicidade/variedade de metadados, diagnósticos não essenciais e perfis extras. Não cortar multi-nó, CRC, contador, detecção de descontinuidade ou orçamento temporal.
+Abra o Kanban para trabalho diário, a linha do tempo para dependências de entrega e as issues para critérios e detalhes. Consulte [milestones](https://github.com/natliaraujo/Neuko/milestones), [regras de atualização](https://github.com/natliaraujo/Neuko/blob/main/docs/KANBAN.md) e [equipe e responsabilidades](Team.md).

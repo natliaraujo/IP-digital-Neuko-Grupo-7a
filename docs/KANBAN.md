@@ -1,30 +1,21 @@
-# Kanban do projeto
+# Kanban e planejamento
 
-Criar um GitHub Project vinculado ao repositório com layout **Board** e campos:
+Acompanhe as issues nas visões de [Kanban](https://github.com/users/natliaraujo/projects/1/views/1), [linha do tempo](https://github.com/users/natliaraujo/projects/1/views/2), [entregas](https://github.com/users/natliaraujo/projects/1/views/3), [prontas](https://github.com/users/natliaraujo/projects/1/views/4), [em andamento](https://github.com/users/natliaraujo/projects/1/views/5) e [bloqueios](https://github.com/users/natliaraujo/projects/1/views/6). Todas usam os mesmos cartões. Os [milestones do repositório](https://github.com/natliaraujo/Neuko/milestones) agrupam o trabalho por incremento.
 
-- **Status:** Backlog, Ready, In progress, In review, Blocked, Done.
-- **Priority:** P0 (bloqueia arquitetura/entrega), P1 (MVP), P2 (desejável), P3 (futuro).
-- **Track:** RTL-Endpoint, RTL-Concentrator, VER, DFT, PHY, Reference Model, Docs/Integration.
-- **Iteration:** W0 (21/12–03/01), W1 (04–17/01), W2 (18–31/01), W3 (01–14/02), W4 (15–28/02).
-- **Target date:** data limite do cartão.
+| Status | Uso |
+|---|---|
+| Backlog | Trabalho identificado que ainda depende de refinamento. |
+| Ready | Responsável de trilha, dependências, escopo e critério de conclusão estão claros. |
+| In Progress | Existe uma pessoa conduzindo a entrega. Limite sugerido de uma issue principal por pessoa, mais uma revisão em paralelo. |
+| In Review | PR ou evidência em revisão, com passos de reprodução. |
+| Blocked | Pré-requisito registrado na própria issue. Volta a Ready quando a condição for resolvida. |
+| Done | Evidência de conclusão está na issue ou no PR integrado. |
 
-## Regras de fluxo
+## Atualização diária
 
-- Backlog: ainda sem refinamento.
-- Ready: requisitos, dependências, aceite e responsável definidos.
-- In progress: no máximo 1–2 issues ativas por pessoa.
-- In review: PR aberta e CI executado.
-- Blocked: dependência externa/decisão em aberto explicitada no comentário.
-- Done: PR integrada, testes e documentação atualizados.
+1. Escolha um cartão Ready do incremento em curso, dando preferência aos P0 sem bloqueio.
+2. Use as relações da issue para identificar quem precisa revisar ou fornecer dependência.
+3. Vincule a PR à issue e atualize o status no Project. Traga comentários ou novas hipóteses que afetem outras trilhas para a própria issue.
+4. Feche a issue depois de integrar seus critérios. Em cartão de aceite de incremento, reúna links para as tarefas e evidências que já existem.
 
-## Visões salvas sugeridas
-
-1. **MVP / P0-P1:** tudo que é necessário para 28/02.
-2. **Por trilha:** agrupar por Track.
-3. **Bloqueios:** Status = Blocked.
-4. **Roadmap:** timeline usando Target date/Iteration.
-5. **Minhas tarefas:** assignee = @me.
-
-## Issues-semente
-
-As issues de criação do repositório ficam no backlog. Use as issues #1–#9 (ou os números atribuídos pelo GitHub) para governança e especificação; depois crie os módulos seguindo as issues de trilha. `docs/ISSUES_BACKLOG.md` contém títulos, descrição e aceite para abrir.
+Os campos de prioridade e trilha ajudam na triagem. A data-alvo representa o limite de conclusão do recorte. O [roadmap](ROADMAP.md) explica o resultado de cada incremento e a [divisão da equipe](TEAM.md) indica as interfaces entre trilhas.

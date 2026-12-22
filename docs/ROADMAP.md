@@ -1,34 +1,22 @@
-# Roadmap — entrega em 28/02/2027
+# Roadmap até 28/02/2027
 
-**Data de referência do bootstrap: 21/12/2026.** O cronograma base do documento começa em 07/12 e o GitHub estava previsto para 06/12; esses marcos são históricos, não devem ser apresentados como tarefas futuras.
+O GitHub Project reúne as mesmas issues nas visões de [Kanban](https://github.com/users/natliaraujo/projects/1/views/1), [linha do tempo](https://github.com/users/natliaraujo/projects/1/views/2) e [entregas](https://github.com/users/natliaraujo/projects/1/views/3). Os [milestones](https://github.com/natliaraujo/Neuko/milestones) organizam os cinco incrementos. Cada incremento precisa produzir um resultado observável e exercitar os testes do próprio recorte.
 
-| Período | Frente integrada | Critério de saída |
+| Incremento e período | Resultado observável | Critério de saída |
 |---|---|---|
-| 07–13/12/2026 (passado) | Fechar decisões e contratos v1; iniciar modelo e RTL em paralelo. | Especificação v1 congelada e tarefas distribuídas. Confirmar se ocorreu; registrar gaps. |
-| 14–20/12/2026 (passado) | Encoder/decoder, pacote comum, esqueletos endpoint/concentrador e smoke tests. | Modelo básico e RTL compilam; síntese inicial. Confirmar estado real. |
-| **21/12/2026–03/01/2027 (agora)** | Trabalho modular durante festas; recuperar decisões/contratos pendentes, testes unitários/assertions iniciais e documentação. | Módulos com testes básicos; integração preparada para 04/01. |
-| 04–17/01/2027 | Integração nominal: snapshot, canais/auxiliares, endereços, CRC, contador e agregação multi-nó. | Fluxo nominal multi-nó simulado; primeiro budget temporal medido. |
-| 18–31/01/2027 | Robustez: retry, timeout, lacunas, duplicidades, overrun, versão, metadados mínimos e dois perfis. | Cenários nominais/erro cobertos; até 64 canais e retry avaliados. |
-| 01–14/02/2027 | Congelar MVP; regressão/assertions; scan/ATPG e implementação física inicial. | Baseline estável; relatórios iniciais DFT/PHY. |
-| 15–28/02/2027 | Correções finais, regressão reproduzível, STA, demonstração, documentação e contingência. | Pacote final entregue até 28/02/2027. |
+| I00 · 21/12–03/01 · Base e contrato | Equipe usa as mesmas interfaces, formatos e cenários. | Contrato, plano de reset/DFT, orçamento inicial e caminho de validação documentados. Hipóteses e aprovações rastreáveis. |
+| I01 · 04–17/01 · Coleta nominal | Modelo, endpoint e concentrador coletam em A e B com entradas sintéticas. | Um comando reproduz a integração até 64 canais com status; medição nominal por perfil. |
+| I02 · 18–31/01 · Robustez do enlace | Coleta preserva prazo e integridade com falhas e releitura. | Cobertura de CRC, timeout, sequência, overrun, metadados e duas taxas; pior caso medido nos dois perfis. |
+| I03 · 01–14/02 · Congelamento e fluxo acadêmico | Baseline funcional revisada com resultados de DFT e síntese do fluxo disponível. | Critérios MVP rastreados para evidências e limitações de ferramentas registradas. |
+| I04 · 15–28/02 · Entrega | Uma clonagem limpa reproduz a demonstração e a regressão. | Pacote final com especificação, RTL, modelo, integração, scripts e relatórios. |
 
-## Plano de recuperação a partir de 21/12
+Datas de dezembro se referem a 2026. Os períodos de janeiro e fevereiro se referem a 2027. Os marcos originais de 07–13/12 e 14–20/12 precederam o bootstrap local. O plano de recuperação parte do estado efetivamente publicado.
 
-1. **21–23/12:** confirmar o que foi realmente concluído em 07–20/12; abrir issues faltantes; encerrar D01–D11 ou explicitar bloqueios; congelar interface/pacote comum em nível mínimo.
-2. **24/12–03/01:** cada trilha avança em módulos desacoplados; endpoint, concentrador e modelo têm testes isolados; documentar hipóteses e preparar ambiente de integração.
-3. **04–17/01:** integração ponta a ponta nominal com Perfil A primeiro; Perfil B por parametrização/teste; medir ciclos reais por nó e janela.
-4. **18–31/01:** fechar erros/robustez e cobertura dos dois perfis; não expandir metadados além do mínimo.
-5. **01–14/02:** congelamento funcional. Só correções de defeitos críticos depois deste marco.
-6. **15–28/02:** estabilização, relatórios, demonstração e pacote final.
+## Paralelismo e caminho crítico
 
-## Prioridade em caso de atraso
+1. Natália e Noboru fecham a menor interface compartilhada, com Matheus revisando os vetores desde I00. Janara revisa reset e testabilidade. Giulio fecha o orçamento inicial.
+2. O endpoint desenvolve captura e snapshot em paralelo ao modelo e à agenda do concentrador. A integração nominal começa com vetores independentes e percorre A e B com canais e status sintéticos.
+3. Timeout, retry e sinais de continuidade vêm com cenários de falha no mesmo incremento. As medições temporais começam no nominal e fecham depois da integração de retry.
+4. Na semana de congelamento, concentre correções em falhas que afetam critérios de aceite. Use o último incremento para reprodução, demonstração e entrega.
 
-Cortar nesta ordem: (1) periodicidade/variedade de metadados; (2) diagnósticos não essenciais; (3) perfis/topologias extras. **Não cortar** multi-nó, até 64 canais, CRC, contador, sinalização explícita de descontinuidade ou validação temporal.
-
-## Marcos de proteção
-
-- 13/12/2026: marco original para congelar decisões v1 — validar o estado, não assumir que ocorreu.
-- 17/01/2027: coleta nominal e budget medidos.
-- 31/01/2027: robustez nos dois perfis coberta.
-- 14/02/2027: MVP congelado.
-- 28/02/2027: entrega final.
+Se o prazo apertar, limite metadados ao comando mínimo sob demanda e reduza diagnósticos opcionais, mantendo os dois perfis, 64 canais, auxiliares, CRC, versionamento, sequência, timeout, retry, erros explícitos e medição temporal. O [contrato em revisão](spec/PROTOCOL-DRAFT.md) e os [cenários](spec/BEHAVIOR.md) definem o percurso técnico.

@@ -1,34 +1,22 @@
-# Projeto Neuko — Wiki
+# Wiki do Neuko
 
-IP digital de aquisição serial endereçável multi-nó — CI Expert 2026/2027.
+O Neuko é um IP digital de aquisição serial endereçável de EEG para até 64 canais, desenvolvido no CI Expert 2026/2027. O pacote final inclui a especificação do protocolo, o modelo de referência aplicável ao firmware, RTL, regressão e evidências do fluxo acadêmico disponível. A entrega está prevista para **28 de fevereiro de 2027**.
 
-## Objetivo
+## Por onde começar
 
-Especificar e implementar um protocolo serial e um IP digital parametrizável que permita a um concentrador consultar múltiplos nós de aquisição, validar integridade/continuidade e agregar até 64 canais.
+1. Prepare o [ambiente de desenvolvimento](Development-Setup.md).
+2. Leia a [arquitetura](Architecture.md), os [perfis](Hardware-Profiles.md) e as [decisões](Protocol-Decisions.md) que afetam sua trilha.
+3. Escolha uma [issue](https://github.com/natliaraujo/Neuko/issues) pronta no [Kanban](https://github.com/users/natliaraujo/projects/1) e siga o [fluxo de contribuição](Contributing.md).
+4. Valide a entrega pelos [cenários e critérios de aceite](Acceptance-Criteria.md).
 
-## MVP
+## Onde encontrar cada informação
 
-- Perfis de referência A (4 nós × 16 canais) e B (8 nós × 8 canais).
-- Dados de canal de 24 bits e palavras auxiliares/status.
-- Endereçamento, versão, contador de amostras e CRC.
-- Retry/timeout com sinalização explícita de erros e conjunto incompleto.
-- Snapshot estável por amostra; sem FIFO multi-amostra.
-- Modelo de referência aplicável ao firmware.
-- Budget temporal medido; metadados subordinados à aquisição.
+| Informação | Referência |
+|---|---|
+| Escopo, sinais, ciclos e fronteira do IP | [Arquitetura](Architecture.md) e [contrato em revisão](https://github.com/natliaraujo/Neuko/blob/main/docs/spec/PROTOCOL-DRAFT.md) |
+| Captura, serialização, validação e agregação | [Interfaces RTL](RTL-Interfaces.md) |
+| Modelo portátil, testes e assertions | [Verificação e modelo](Verification.md) |
+| Orçamento, reset, scan e evidências de implementação | [Temporização e DFT](Timing-and-DFT.md) |
+| Responsabilidades, critérios e entregas | [Equipe](Team.md), [requisitos](Requirements.md) e [Roadmap](Roadmap.md) |
 
-## Equipe
-
-Giulio (PHY/coordenação), Noboru (RTL/concentrador), Natália (RTL/endpoint), Matheus (VER/modelo), Janara (DFT).
-
-## Navegação
-
-- [Arquitetura](Architecture)
-- [Requisitos](Requirements)
-- [Decisões de protocolo](Protocol-Decisions)
-- [Perfis de hardware](Hardware-Profiles)
-- [Divisão da equipe](Team)
-- [Roadmap](Roadmap)
-- [Setup e contribuição](Development-Setup)
-- [Critérios de aceite](Acceptance-Criteria)
-
-**Entrega final: 28/02/2027.** O roadmap está atualizado para o ponto de referência de 21/12/2026.
+Os textos da Wiki são revisados no repositório, sob `docs/wiki/`. Atualize a fonte junto com o contrato, comportamento ou comando que mudou. As decisões aprovadas são registradas em [DECISIONS.md](https://github.com/natliaraujo/Neuko/blob/main/docs/spec/DECISIONS.md).

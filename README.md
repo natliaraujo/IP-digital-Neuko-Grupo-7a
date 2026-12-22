@@ -4,6 +4,12 @@ Repositório de desenvolvimento do CI Expert 2026/2027. O objetivo é especifica
 
 > **Estado inicial:** base de engenharia e documentação. Os parâmetros marcados como pendentes não devem ser codificados como decisões definitivas até serem aprovados em `docs/spec/DECISIONS.md`.
 
+## Colabore pelo GitHub
+
+**[Issues](https://github.com/natliaraujo/Neuko/issues)** · **[Kanban e Roadmap](https://github.com/users/natliaraujo/projects/1)** · **[Milestones](https://github.com/natliaraujo/Neuko/milestones)** · **[Wiki](https://github.com/natliaraujo/Neuko/wiki)** · **[Contribuição](CONTRIBUTING.md)**
+
+O [contrato de trabalho](docs/spec/PROTOCOL-DRAFT.md) detalha a configuração proposta para simulação. Os [cenários de aceite](docs/spec/BEHAVIOR.md) orientam implementação, testes e revisão nos dois perfis. Escolha uma issue pronta no quadro e abra a PR a partir de um fork.
+
 ## Objetivo e entrega
 
 **Entrega final:** 28/02/2027. O pacote deve conter especificação v1, modelo de referência reutilizável pelo firmware, RTL parametrizável, regressão reproduzível, assertions/cobertura e relatórios DFT/PHY compatíveis com os recursos do CI Expert.
@@ -59,7 +65,7 @@ constraints/         SDC e restrições (quando definidos)
 dft/                 plano de testabilidade, scan/ATPG e relatórios
 physical/            fluxo PHY/implementação física e relatórios
 firmware/            integração/exemplos de uso do modelo
- docs/                especificação, arquitetura, decisões, planos e atas
+docs/                 especificação, arquitetura, decisões, planos e atas
 scripts/              automação local/CI
 ```
 

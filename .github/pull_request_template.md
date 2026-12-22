@@ -1,18 +1,22 @@
-## Resumo
+## Objetivo e escopo
 
-## Issue relacionada
-Closes #
+<!-- Indique o resultado deste recorte. -->
 
-## Trilha / responsável
+## Relação com a issue
 
-## Decisões/assumptions
-- [ ] Não introduzi parâmetros ainda pendentes sem registrar a hipótese.
+<!-- Use Closes #N quando todos os critérios forem cumpridos. -->
 
-## Como validar
-- [ ] Comandos executados:
-- [ ] Resultado:
+## Decisões e interfaces
 
-## Checklist
-- [ ] Testes/assertions atualizados.
-- [ ] Documentação atualizada.
-- [ ] Revisão cruzada solicitada.
+<!-- Cite D01–D11 quando aplicável, hipóteses, perfis e pontos para revisão cruzada. -->
+
+## Evidência reproduzível
+
+- Comando e versão da ferramenta
+- Perfis, taxas e cenários exercitados
+- Resultado e limitações
+
+## Revisão
+
+- [ ] A documentação acompanha o comportamento alterado.
+- [ ] Testes e evidências correspondem aos critérios da issue.
