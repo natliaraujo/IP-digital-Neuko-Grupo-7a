@@ -1,3 +1,5 @@
+`timescale 1ns/1ps
+
 // Isolated prototype for D04/D08. CONVERTERS is 2 for A and 1 for B.
 module endpoint_snapshot #(
     parameter integer CONVERTERS = 2,

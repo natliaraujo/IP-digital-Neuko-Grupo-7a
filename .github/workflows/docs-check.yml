@@ -37,3 +37,14 @@ jobs:
           if broken_links:
               raise SystemExit("\n".join(broken_links))
           PY
+      - name: Test endpoint snapshot in both profiles
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y iverilog
+          for converters in 2 1; do
+            iverilog -g2012 -Wall -s endpoint_snapshot_tb \
+              -Pendpoint_snapshot_tb.CONVERTERS="$converters" \
+              -o "/tmp/snapshot-$converters" \
+              rtl/endpoint/endpoint_snapshot.sv verification/tb/endpoint_snapshot_tb.sv
+            vvp "/tmp/snapshot-$converters"
+          done
