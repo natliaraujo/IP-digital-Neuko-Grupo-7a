@@ -12,9 +12,10 @@
 
 ## Evidência reproduzível
 
-- Comando e versão da ferramenta
-- Perfis, taxas e cenários exercitados
-- Resultado e limitações
+- Artefato entregue, comando e versão da ferramenta
+- Perfis, taxas, estímulo e interfaces simuladas quando aplicável
+- Resultado esperado e resultado observado
+- Local da evidência e limitações
 
 ## Revisão
 

@@ -12,6 +12,12 @@ As [issues públicas](https://github.com/natliaraujo/IPDigitalNeukoGrupo7a/issue
 | [Endpoint](https://github.com/natliaraujo/IPDigitalNeukoGrupo7a/issues?q=is%3Aissue%20is%3Aopen%20label%3Aendpoint) e [concentrador](https://github.com/natliaraujo/IPDigitalNeukoGrupo7a/issues?q=is%3Aissue%20is%3Aopen%20label%3Aconcentrador) | Snapshot, troca serial, agenda, validação, agregação e recuperação. |
 | [Verificação](https://github.com/natliaraujo/IPDigitalNeukoGrupo7a/issues?q=is%3Aissue%20is%3Aopen%20label%3Averification), [DFT](https://github.com/natliaraujo/IPDigitalNeukoGrupo7a/issues?q=is%3Aissue%20is%3Aopen%20label%3Adft) e [PHY](https://github.com/natliaraujo/IPDigitalNeukoGrupo7a/issues?q=is%3Aissue%20is%3Aopen%20label%3Aphy) | Vetores, modelo, regressão, requisitos de testabilidade, orçamento e evidências acadêmicas. |
 
+## O que fechar significa
+
+A seção **Demonstração de fechamento** de cada issue descreve o teste ou percurso, e a evidência indica o artefato verificável que fica disponível. Para uma tarefa de RTL, isso pode ser um bloco executado com estímulos sintéticos e saída conferida. Para integração, é uma troca real de quadros ou uma janela agregada. Para documentação e temporização, é uma tabela, vetor ou cálculo que outra pessoa consegue refazer.
+
+Use a issue para localizar a execução na PR e o [roadmap](ROADMAP.md) para identificar o próximo incremento que consome o resultado.
+
 ## Como rotular
 
 - Use `feature`, `documentation`, `architecture`, `environment`, `development`, `ci-cd`, `automation` ou `quality` para caracterizar o trabalho.

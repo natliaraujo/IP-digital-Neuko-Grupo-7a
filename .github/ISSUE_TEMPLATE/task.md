@@ -15,6 +15,14 @@ about: Propor um recorte de implementação, documentação, verificação ou en
 
 - [ ] Descreva uma evidência que outra pessoa consegue reproduzir.
 
+## Demonstração de fechamento
+
+<!-- Descreva o estímulo e o resultado observável. Para um bloco isolado, identifique o que será simulado. Para um aceite, descreva o percurso integrado. -->
+
+### Evidência
+
+<!-- Indique o artefato que ficará utilizável e como outra pessoa poderá conferir o resultado. -->
+
 ## Rastreabilidade e entrega
 
 - Requisitos, decisões ou cenários

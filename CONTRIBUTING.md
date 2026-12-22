@@ -19,6 +19,8 @@ git switch -c docs/1-contrato upstream/main
 
 Uma issue de execução entrega um resultado verificável em uma fronteira ou comportamento. Dê a ela objetivo, escopo, critérios testáveis, cenário ou requisito, responsável de trilha e incremento. Use uma subissue quando o recorte contribuir para a conclusão de uma entrega maior.
 
+Em **Demonstração de fechamento**, indique o estímulo, o resultado observável e o artefato que a próxima tarefa conseguirá usar. Para um bloco isolado, informe quais vizinhos são simulados. Para um aceite, execute de ponta a ponta a parte descrita no cartão. Na PR, inclua o comando que realmente foi executado e a evidência do resultado. Para contratos e relatórios, indique o exemplo, a tabela ou o cálculo que outra pessoa consegue conferir.
+
 Registre um bloqueio nativo no GitHub quando a issue consumidora precisar de uma interface, artefato ou evidência da outra para cumprir seu critério de conclusão. Se um stub, vetor ou contrato provisório permitir atingir o recorte isolado, registre a relação em **Coordenação em paralelo** e reserve a dependência para o cartão que de fato integra as duas partes. Consulte os [rótulos do backlog](docs/ISSUES_BACKLOG.md).
 
 ## Pull requests
