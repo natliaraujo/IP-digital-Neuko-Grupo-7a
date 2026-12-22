@@ -9,11 +9,11 @@ about: Propor um recorte de implementação, documentação, verificação ou en
 
 ## Escopo
 
-<!-- Quais módulos, interfaces e comportamentos entram neste recorte? -->
+<!-- Que interface, artefato ou comportamento entra neste recorte? -->
 
 ## Critérios de conclusão
 
-- [ ] Descreva o comportamento testável e a evidência correspondente.
+- [ ] Descreva uma evidência que outra pessoa consegue reproduzir.
 
 ## Rastreabilidade e entrega
 
@@ -23,4 +23,10 @@ about: Propor um recorte de implementação, documentação, verificação ou en
 
 ## Relações
 
-<!-- Liste os pré-requisitos por número ou URL e indique a dependência no GitHub. -->
+### Bloqueios de execução ou aceite
+
+<!-- Use a dependência nativa do GitHub quando a outra issue entregar uma entrada indispensável. -->
+
+### Coordenação em paralelo
+
+<!-- Referencie stubs, vetores e interfaces que permitem avançar. Se fizer parte de um aceite maior, vincule como subissue. -->

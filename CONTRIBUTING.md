@@ -15,6 +15,12 @@ git fetch upstream
 git switch -c docs/1-contrato upstream/main
 ```
 
+## Recortes, dependências e rótulos
+
+Uma issue de execução entrega um resultado verificável em uma fronteira ou comportamento. Dê a ela objetivo, escopo, critérios testáveis, cenário ou requisito, responsável de trilha e incremento. Use uma subissue quando o recorte contribuir para a conclusão de uma entrega maior.
+
+Registre um bloqueio nativo no GitHub quando a issue consumidora precisar de uma interface, artefato ou evidência da outra para cumprir seu critério de conclusão. Se um stub, vetor ou contrato provisório permitir atingir o recorte isolado, registre a relação em **Coordenação em paralelo** e reserve a dependência para o cartão que de fato integra as duas partes. Consulte os [rótulos do backlog](docs/ISSUES_BACKLOG.md).
+
 ## Pull requests
 
 Abra a PR para `natliaraujo/Neuko:main` a partir do seu fork. Relacione a issue com `Closes #N` quando a PR cumprir todos os critérios. Inclua objetivo, escopo, decisões usadas, comandos e evidências. Peça a revisão de outra pessoa da trilha. Mudanças em `rtl/common`, formato serial ou interfaces topo precisam de revisão de Natália e Noboru, com Matheus nos impactos de verificação.

@@ -4,7 +4,7 @@
 
 Cada nó captura, no evento comum de amostragem, sua amostra corrente, contador e palavras auxiliares. O snapshot permanece estável enquanto o concentrador realiza consultas endereçadas e determinísticas pela interface serial. O concentrador valida endereço, versão, tipo/formato, CRC e continuidade antes de aceitar cada resposta; depois agrega os dados e sinaliza se o conjunto está completo e íntegro.
 
-Metadados (identificação da placa, temperatura, contadores/flags de diagnóstico) são consultados por comando separado e somente depois da leitura de todos os nós. Nunca podem atrasar a próxima amostra de EEG.
+Metadados são consultados sob demanda por comando separado, depois da coleta EEG e quando houver saldo temporal comprovado. Identificação estática e diagnóstico mínimo são a proposta inicial de D07. Nunca podem atrasar a próxima amostra de EEG.
 
 ## 2. Perfis
 
@@ -67,3 +67,17 @@ Clock/reset comuns; configuração e endereço; entradas de amostra e auxiliares
 A fonte externa apresenta uma amostra coerente no evento comum. O endpoint responde a consultas para seu endereço e informa eventos locais de snapshot e transmissão. O concentrador associa respostas à janela em curso e preserva diagnósticos em separado da validade e dos dados agregados. O modelo independente verifica o contrato pela interface serial e explica o resultado de cada slot.
 
 Para a primeira simulação, a [proposta de contrato](spec/PROTOCOL-DRAFT.md) descreve sinais, perfis, formato de quadro, comportamento de retenção, retomada após falha e orçamento estimado. A [especificação de comportamento](spec/BEHAVIOR.md) define os resultados observáveis por requisito. [DECISIONS.md](spec/DECISIONS.md) registra o fechamento das escolhas que afetam interoperabilidade.
+
+## 10. Fronteiras para integração incremental
+
+Use o contrato em revisão para combinar testes isolados com os percursos de aceitação. Estímulos sintéticos são suficientes para validar uma fronteira antes que a implementação vizinha fique disponível.
+
+| Fronteira | Resultado que o produtor entrega | Como validar antes da integração |
+|---|---|---|
+| Fonte síncrona → snapshot | Bundle coerente de canais, auxiliares e validade no evento comum, com sequência observável. | Variar canais e status por evento, forçar entrada inválida e injetar conclusão de TX. |
+| Parser de consulta → resposta do endpoint | Pedido validado para o endereço do nó. O TX usa o snapshot estável que pertence à janela. | Testar parser com estímulo serial e TX com pedido interno e snapshot sintéticos. |
+| Enlace digital → parser de resposta do concentrador | Bits no enable acordado, seguidos de uma resposta decodificada ou rejeição explícita. | Usar vetores independentes e validar um endpoint real com um parser real antes do teste multi-nó. |
+| Validação e janela → agregação | Dado aceito com endereço, sequência, canais e status. Erros permanecem observáveis mesmo quando uma releitura recupera o dado. | Injetar respostas aceitas, inválidas ou ausentes e conferir a saída por posição, nos dois perfis. |
+| Fim da coleta → admissão de metadados | Resultado terminal da coleta e saldo até a próxima janela, incluindo a guarda. | Simular estados de fim e prazos antes de ligar a requisição ao endpoint. |
+
+A primeira entrega de RTL integrada prova a troca de quadros com um único nó. O aceite nominal exercita o scheduler e a agregação com A e B até 64 canais. A rodada de robustez comprova timeout, continuidade, overrun, releitura e metadados no resultado da janela. O modelo e as evidências acadêmicas evoluem em paralelo com essas integrações, conforme o [roadmap](ROADMAP.md).
