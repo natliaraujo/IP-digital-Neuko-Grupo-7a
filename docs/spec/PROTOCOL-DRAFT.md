@@ -76,3 +76,5 @@ Use 500 SPS como referência e 250 SPS como segunda configuração de simulaçã
 | B | 56 bits | 320 bits | 392 ciclos | 3.560 ciclos | 536 ciclos |
 
 Com enable a cada dois ciclos, a mesma conta dá 6.032 e 6.944 ciclos em A e B. O orçamento real deve medir ida, volta, turnaround, validação, timeout, retry e fechamento da janela nos dois perfis. Relate o primeiro e o último ciclo de cada evento e a folga até a próxima captura. Os números da tabela são limites de planejamento sujeitos à simulação e à confirmação do enlace.
+
+Veja a [tabela de bordas do snapshot](SNAPSHOT-DRAFT.md) para os cenários de captura, releitura e overrun usados na bancada.

@@ -1,6 +1,6 @@
 # Kanban e planejamento
 
-As visões de [Kanban](https://github.com/users/natliaraujo/projects/1/views/1), [linha do tempo](https://github.com/users/natliaraujo/projects/1/views/2), [aceites](https://github.com/users/natliaraujo/projects/1/views/3), [prontas](https://github.com/users/natliaraujo/projects/1/views/4), [em andamento](https://github.com/users/natliaraujo/projects/1/views/5) e [bloqueios](https://github.com/users/natliaraujo/projects/1/views/6) compartilham os mesmos cartões. Os [milestones](https://github.com/natliaraujo/IPDigitalNeukoGrupo7a/milestones) organizam os incrementos. As datas dos cartões mostram a janela de trabalho pretendida dentro do marco.
+As visões de [Kanban](https://github.com/users/natliaraujo/projects/1/views/1), [linha do tempo](https://github.com/users/natliaraujo/projects/1/views/2), [aceites](https://github.com/users/natliaraujo/projects/1/views/3), [prontas](https://github.com/users/natliaraujo/projects/1/views/4), [em andamento](https://github.com/users/natliaraujo/projects/1/views/5) e [bloqueios](https://github.com/users/natliaraujo/projects/1/views/6) compartilham os mesmos cartões. Os [milestones](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/milestones) organizam os incrementos. As datas dos cartões mostram a janela de trabalho pretendida dentro do marco.
 
 | Status | Uso |
 |---|---|
