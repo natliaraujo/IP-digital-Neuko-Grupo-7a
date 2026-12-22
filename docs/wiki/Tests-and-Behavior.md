@@ -1,6 +1,6 @@
 # Testes e comportamento
 
-Descreva o caso em três partes: **Dado** o estado inicial, **quando** ocorrer o estímulo, **então** observe o resultado na interface. Use os cenários [B01–B09](https://github.com/natliaraujo/IPDigitalNeukoGrupo7a/blob/main/docs/spec/BEHAVIOR.md) como referência e mantenha no testbench os detalhes de clocks, fixtures ou de execução.
+Descreva o caso em três partes: **Dado** o estado inicial, **quando** ocorrer o estímulo, **então** observe o resultado na interface. Use os cenários [B01–B09](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/blob/main/docs/spec/BEHAVIOR.md) como referência e mantenha no testbench os detalhes de clocks, fixtures ou de execução.
 
 | Camada | Exemplo de evidência |
 |---|---|

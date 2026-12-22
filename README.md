@@ -1,4 +1,4 @@
-# IP digital Neuko Grupo 7a
+# IP digital - Neuko Grupo - 7a
 
 IP digital parametrizável para aquisição serial endereçada de EEG em até 64 canais.
 
@@ -8,7 +8,7 @@ Repositório de desenvolvimento do CI Expert 2026/2027. O concentrador consulta 
 
 ## Colabore pelo GitHub
 
-**[Issues](https://github.com/natliaraujo/IPDigitalNeukoGrupo7a/issues)** · **[Kanban e Roadmap](https://github.com/users/natliaraujo/projects/1)** · **[Milestones](https://github.com/natliaraujo/IPDigitalNeukoGrupo7a/milestones)** · **[Wiki](https://github.com/natliaraujo/IPDigitalNeukoGrupo7a/wiki)** · **[Contribuição](CONTRIBUTING.md)**
+**[Issues](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/issues)** · **[Kanban e Roadmap](https://github.com/users/natliaraujo/projects/1)** · **[Milestones](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/milestones)** · **[Wiki](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/wiki)** · **[Contribuição](CONTRIBUTING.md)**
 
 O [contrato de trabalho](docs/spec/PROTOCOL-DRAFT.md) detalha a configuração proposta para simulação. Os [cenários de aceite](docs/spec/BEHAVIOR.md) orientam implementação, testes e revisão nos dois perfis. Consulte as [entregas funcionais](docs/ROADMAP.md) e escolha um recorte pronto no [backlog](docs/ISSUES_BACKLOG.md). Cada issue indica o que demonstrar para fechar. Use uma branch do repositório se tiver acesso de escrita, ou um fork.
 

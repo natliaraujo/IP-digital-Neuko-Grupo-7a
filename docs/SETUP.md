@@ -22,8 +22,8 @@ A pasta padrão indicada para este projeto:
 ```bash
 mkdir -p ~/Projetos
 cd ~/Projetos
-git clone https://github.com/natliaraujo/IPDigitalNeukoGrupo7a.git
-cd IPDigitalNeukoGrupo7a
+git clone https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a.git
+cd IP-digital-Neuko-Grupo-7a
 code .
 ```
 
@@ -32,12 +32,12 @@ Para contribuir, crie uma branch se tiver acesso de escrita ou use um fork. O [g
 ## Verificação inicial
 
 ```bash
-cd ~/Projetos/IPDigitalNeukoGrupo7a
+cd ~/Projetos/IP-digital-Neuko-Grupo-7a
 git status --short
 find . -maxdepth 3 -type f | sort
 ```
 
-A [checagem do GitHub](https://github.com/natliaraujo/IPDigitalNeukoGrupo7a/actions) cobre a presença dos documentos e valida a sintaxe do script de publicação da Wiki. A [issue de ambiente](https://github.com/natliaraujo/IPDigitalNeukoGrupo7a/issues/2) acompanha os comandos de lint, simulação e modelo que virão com os primeiros alvos compiláveis.
+A [checagem do GitHub](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/actions) cobre a presença dos documentos e valida a sintaxe do script de publicação da Wiki. A [issue de ambiente](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/issues/2) acompanha os comandos de lint, simulação e modelo que virão com os primeiros alvos compiláveis.
 
 ## Codex no VS Code
 

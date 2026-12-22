@@ -10,4 +10,4 @@ O modelo portátil representa o protocolo a partir dos documentos aprovados. Ele
 4. **Orçamento temporal** mede início e término de cada slot, uma releitura, validação, janela total e saldo para metadados.
 5. **Assertions** verificam snapshot estável durante quadro ativo, resposta somente ao endereço selecionado, rejeição antes de agregar e publicação de ausência ao final da janela.
 
-Para contribuir, cite o [cenário B01–B09](https://github.com/natliaraujo/IPDigitalNeukoGrupo7a/blob/main/docs/spec/BEHAVIOR.md), o comando e a versão da ferramenta. Use entradas sintéticas e inclua o perfil, a taxa e o resultado observado na PR.
+Para contribuir, cite o [cenário B01–B09](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/blob/main/docs/spec/BEHAVIOR.md), o comando e a versão da ferramenta. Use entradas sintéticas e inclua o perfil, a taxa e o resultado observado na PR.
