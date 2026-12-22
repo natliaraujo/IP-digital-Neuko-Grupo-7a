@@ -1,6 +1,6 @@
 # Organização e publicação da Wiki
 
-A [Wiki pública](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/wiki) é a porta de entrada para ambiente, contribuição, arquitetura, comportamento, verificação, DFT e planejamento. Sua fonte editável fica em [docs/wiki/](wiki/Home.md). O contrato, requisitos, decisões e cenários são versionados em `docs/spec/`. Os guias de [contribuição](wiki/Contributing.md), [issues e dependências](wiki/Issues-and-Dependencies.md) e [testes por comportamento](wiki/Tests-and-Behavior.md) conectam essas fontes ao trabalho diário.
+A [Wiki pública](https://github.com/natliaraujo/IPDigitalNeukoGrupo7a/wiki) é a porta de entrada para ambiente, contribuição, arquitetura, comportamento, verificação, DFT e planejamento. Sua fonte editável fica em [docs/wiki/](wiki/Home.md). O contrato, requisitos, decisões e cenários são versionados em `docs/spec/`. Os guias de [contribuição](wiki/Contributing.md), [issues e dependências](wiki/Issues-and-Dependencies.md) e [testes por comportamento](wiki/Tests-and-Behavior.md) conectam essas fontes ao trabalho diário.
 
 ## Como atualizar
 
