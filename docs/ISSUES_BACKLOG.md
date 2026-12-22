@@ -1,4 +1,4 @@
-# Backlog do IP digital - Neuko Grupo - 7a
+# Backlog do IP digital - Neuko - Grupo 7a
 
 As [issues públicas](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/issues) registram os recortes, seus resultados verificáveis e as dependências reais. Cada cartão pertence a um [milestone](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/milestones), e o [GitHub Project](https://github.com/users/natliaraujo/projects/1) mantém prioridade, trilha, papel, datas e status.
 

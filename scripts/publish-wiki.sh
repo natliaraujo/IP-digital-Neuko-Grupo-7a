@@ -32,5 +32,5 @@ fi
 
 author_name="$(git -C "$repository_root" config user.name)"
 author_email="$(git -C "$repository_root" config user.email)"
-git -C "$wiki_path" -c "user.name=$author_name" -c "user.email=$author_email" commit -m 'docs: sincronizar guias do IP digital - Neuko Grupo - 7a'
+git -C "$wiki_path" -c "user.name=$author_name" -c "user.email=$author_email" commit -m 'docs: sincronizar guias do IP digital - Neuko - Grupo 7a'
 git_with_github -C "$wiki_path" push origin HEAD

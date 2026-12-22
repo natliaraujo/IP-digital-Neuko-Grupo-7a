@@ -10,7 +10,7 @@
 
 Use **Blocked by** quando o recorte precisa do artefato para concluir. Use **subissue** quando a tarefa compõe um aceite maior. Use **Coordenação em paralelo** para resultados que serão integrados depois. Um mesmo cartão pode ter pai e dependência de outro recorte quando essas relações representam coisas distintas.
 
-## Exemplo de fluxo no IP digital - Neuko Grupo - 7a
+## Exemplo de fluxo no IP digital - Neuko - Grupo 7a
 
 - O [contrato de captura](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/issues/22) permite fazer o [snapshot](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/issues/6). A [bancada](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/issues/25) pode ser desenvolvida com fontes e retornos simulados.
 - O [agregador](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/issues/31) pode validar mapeamento e completude com respostas injetadas. A [coleta nominal](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/issues/10) é o ponto em que ele precisa do scheduler e da recepção integrados.
