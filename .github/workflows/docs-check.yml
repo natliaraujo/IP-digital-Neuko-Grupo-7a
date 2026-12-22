@@ -22,3 +22,18 @@ jobs:
           test -s docs/wiki/Home.md
           test -s docs/wiki/_Sidebar.md
           bash -n scripts/publish-wiki.sh
+      - name: Check local links between Wiki pages
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+
+          broken_links = []
+          for page in sorted(Path("docs/wiki").glob("*.md")):
+              for target in re.findall(r"\]\(([^\s():#]+\.md)(?:#[^)]*)?\)", page.read_text()):
+                  if not (page.parent / target).is_file():
+                      broken_links.append(f"{page} → {target}")
+
+          if broken_links:
+              raise SystemExit("\n".join(broken_links))
+          PY
