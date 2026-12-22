@@ -1,4 +1,4 @@
-# IP digital - Neuko
+# IP digital - Neuko - Grupo 7a
 
 IP digital parametrizável para aquisição serial endereçada de EEG em até 64 canais.
 
@@ -17,9 +17,9 @@ O projeto do CI Expert 2026/2027 reúne endpoint, concentrador, modelo portátil
 |---|---|
 | Arquitetura, blocos e ordem de integração | [Arquitetura](Architecture.md) e [interfaces RTL](RTL-Interfaces.md) |
 | Configuração de canais, auxiliares e endereços | [Perfis de hardware](Hardware-Profiles.md) |
-| Regras do protocolo e aprovações pendentes | [Contrato em revisão](https://github.com/natliaraujo/Neuko/blob/main/docs/spec/PROTOCOL-DRAFT.md) e [decisões](Protocol-Decisions.md) |
+| Regras do protocolo e aprovações pendentes | [Contrato em revisão](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/blob/main/docs/spec/PROTOCOL-DRAFT.md) e [decisões](Protocol-Decisions.md) |
 | Resultados esperados, modelo e regressão | [Critérios de aceite](Acceptance-Criteria.md) e [verificação](Verification.md) |
 | Orçamento, reset, scan e implantação acadêmica | [Temporização e DFT](Timing-and-DFT.md) |
-| Responsabilidades, marcos e evidências | [Equipe](Team.md), [roadmap](Roadmap.md) e [milestones](https://github.com/natliaraujo/Neuko/milestones) |
+| Responsabilidades, marcos e evidências | [Equipe](Team.md), [roadmap](Roadmap.md) e [milestones](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/milestones) |
 
-Atualize os guias em `docs/wiki/` na mesma PR que mudar uma instrução de contribuição ou comportamento descrito. Use a especificação versionada para detalhes normativos e o GitHub Project para status, datas e dependências. Os [documentos de decisão](https://github.com/natliaraujo/Neuko/blob/main/docs/spec/DECISIONS.md) identificam as hipóteses ainda em revisão.
+Atualize os guias em `docs/wiki/` na mesma PR que mudar uma instrução de contribuição ou comportamento descrito. Use a especificação versionada para detalhes normativos e o GitHub Project para status, datas e dependências. Os [documentos de decisão](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/blob/main/docs/spec/DECISIONS.md) identificam as hipóteses ainda em revisão.

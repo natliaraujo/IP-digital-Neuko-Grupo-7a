@@ -20,24 +20,24 @@ Se algum pacote não existir no repositório habilitado, consultar `pacman -Ss <
 A pasta padrão indicada para este projeto:
 
 ```bash
-mkdir -p /home/natalia/Projetos
-cd /home/natalia/Projetos
-git clone https://github.com/natliaraujo/Neuko.git
-cd /home/natalia/Projetos/Neuko
+mkdir -p ~/Projetos
+cd ~/Projetos
+git clone https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a.git
+cd IP-digital-Neuko-Grupo-7a
 code .
 ```
 
-Para enviar PRs, faça um fork e clone o fork conforme o [guia de contribuição](../CONTRIBUTING.md). O clone acima serve para consultar e reproduzir a versão pública.
+Para contribuir, crie uma branch se tiver acesso de escrita ou use um fork. O [guia de contribuição](../CONTRIBUTING.md) descreve os dois fluxos.
 
 ## Verificação inicial
 
 ```bash
-cd /home/natalia/Projetos/Neuko
+cd ~/Projetos/IP-digital-Neuko-Grupo-7a
 git status --short
 find . -maxdepth 3 -type f | sort
 ```
 
-A [checagem do GitHub](https://github.com/natliaraujo/Neuko/actions) cobre a presença dos documentos e valida a sintaxe do script de publicação da Wiki. A [issue de ambiente](https://github.com/natliaraujo/Neuko/issues/2) acompanha os comandos de lint, simulação e modelo que virão com os primeiros alvos compiláveis.
+A [checagem do GitHub](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/actions) cobre a presença dos documentos e valida a sintaxe do script de publicação da Wiki. A [issue de ambiente](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/issues/2) acompanha os comandos de lint, simulação e modelo que virão com os primeiros alvos compiláveis.
 
 ## Codex no VS Code
 

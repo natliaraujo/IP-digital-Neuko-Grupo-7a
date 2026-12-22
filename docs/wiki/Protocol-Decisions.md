@@ -18,4 +18,4 @@ Todas as decisões D01–D11 permanecem pendentes até confirmação com Viníci
 
 Nenhuma proposta nesta página é uma decisão homologada.
 
-A [proposta de contrato](https://github.com/natliaraujo/Neuko/blob/main/docs/spec/PROTOCOL-DRAFT.md) permite a comparação de vetores e do orçamento estimado antes do fechamento. Registre a aprovação de cada escolha no [documento versionado de decisões](https://github.com/natliaraujo/Neuko/blob/main/docs/spec/DECISIONS.md), com evidência, data e responsáveis.
+A [proposta de contrato](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/blob/main/docs/spec/PROTOCOL-DRAFT.md) permite a comparação de vetores e do orçamento estimado antes do fechamento. Registre a aprovação de cada escolha no [documento versionado de decisões](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/blob/main/docs/spec/DECISIONS.md), com evidência, data e responsáveis.

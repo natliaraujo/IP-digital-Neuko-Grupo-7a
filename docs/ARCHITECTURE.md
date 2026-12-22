@@ -19,7 +19,7 @@ Metadados são consultados sob demanda por comando separado, depois da coleta EE
 - 8 canais + 1 palavra de status por nó; 9 palavras de 24 bits.
 - 64 canais agregados no máximo.
 
-Os dois perfis devem ser suportados por parâmetros; o Perfil A é a proposta para priorização de firmware/síntese, a confirmar com a Neuko.
+Os dois perfis devem ser suportados por parâmetros; o Perfil A é a proposta para priorização de firmware/síntese, a confirmar com a empresa parceira.
 
 ## 3. Blocos RTL
 
