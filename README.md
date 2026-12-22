@@ -1,6 +1,8 @@
-# Projeto Neuko — IP digital de aquisição serial multi-nó
+# IP digital - Neuko
 
-Repositório de desenvolvimento do CI Expert 2026/2027. O objetivo é especificar e implementar um protocolo serial endereçável e um IP digital parametrizável para que um concentrador consulte múltiplos nós de aquisição, valide integridade/continuidade e agregue até 64 canais.
+IP digital parametrizável para aquisição serial endereçada de EEG em até 64 canais.
+
+Repositório de desenvolvimento do CI Expert 2026/2027. O concentrador consulta nós de aquisição endereçados, valida integridade e continuidade e agrega os dados e os status da janela.
 
 > **Estado inicial:** base de engenharia e documentação. Os parâmetros marcados como pendentes não devem ser codificados como decisões definitivas até serem aprovados em `docs/spec/DECISIONS.md`.
 
@@ -8,7 +10,7 @@ Repositório de desenvolvimento do CI Expert 2026/2027. O objetivo é especifica
 
 **[Issues](https://github.com/natliaraujo/Neuko/issues)** · **[Kanban e Roadmap](https://github.com/users/natliaraujo/projects/1)** · **[Milestones](https://github.com/natliaraujo/Neuko/milestones)** · **[Wiki](https://github.com/natliaraujo/Neuko/wiki)** · **[Contribuição](CONTRIBUTING.md)**
 
-O [contrato de trabalho](docs/spec/PROTOCOL-DRAFT.md) detalha a configuração proposta para simulação. Os [cenários de aceite](docs/spec/BEHAVIOR.md) orientam implementação, testes e revisão nos dois perfis. Escolha uma issue pronta no quadro e abra a PR a partir de um fork.
+O [contrato de trabalho](docs/spec/PROTOCOL-DRAFT.md) detalha a configuração proposta para simulação. Os [cenários de aceite](docs/spec/BEHAVIOR.md) orientam implementação, testes e revisão nos dois perfis. Consulte as [entregas funcionais](docs/ROADMAP.md) e escolha um recorte pronto no [backlog](docs/ISSUES_BACKLOG.md). Abra a PR a partir de um fork.
 
 ## Objetivo e entrega
 

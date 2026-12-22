@@ -1,13 +1,13 @@
 # Roadmap e Kanban
 
-Use o [GitHub Project](https://github.com/users/natliaraujo/projects/1) para consultar status, datas e bloqueios nos mesmos cartões. O [roadmap versionado](https://github.com/natliaraujo/Neuko/blob/main/docs/ROADMAP.md) explica os critérios de passagem.
+Os [milestones](https://github.com/natliaraujo/Neuko/milestones) organizam os incrementos até 28/02/2027. O [Kanban](https://github.com/users/natliaraujo/projects/1/views/1), a [linha do tempo](https://github.com/users/natliaraujo/projects/1/views/2) e a [visão de aceites](https://github.com/users/natliaraujo/projects/1/views/3) compartilham os cartões.
 
-| Incremento | Resultado |
+| Incremento | Evidência esperada |
 |---|---|
-| I00 · até 03/01 | Contrato, vetores iniciais e preparação compartilhada. |
-| I01 · até 17/01 | Coleta nominal reproduzível nos dois perfis. |
-| I02 · até 31/01 | Erros explícitos, retry, regressão e orçamento medido. |
-| I03 · até 14/02 | MVP congelado com evidências técnicas e acadêmicas. |
-| I04 · até 28/02 | Pacote e demonstração finais reproduzíveis. |
+| I00 · até 03/01 | Contratos de captura, quadro e slot, vetores e bancada preparada com stubs. |
+| I01 · até 17/01 | [Endpoint em bancada](https://github.com/natliaraujo/Neuko/issues/29), [um nó recebido no concentrador](https://github.com/natliaraujo/Neuko/issues/30) e [coleta nominal em A e B](https://github.com/natliaraujo/Neuko/issues/10), com até 64 canais e status. |
+| I02 · até 31/01 | [Regressão integrada](https://github.com/natliaraujo/Neuko/issues/13) com falhas, releitura e metadados e [pior caso medido](https://github.com/natliaraujo/Neuko/issues/14). |
+| I03 · até 14/02 | [Baseline funcional](https://github.com/natliaraujo/Neuko/issues/17), com obtenção de evidências DFT e síntese em paralelo. |
+| I04 · até 28/02 | [Pacote e demonstração finais](https://github.com/natliaraujo/Neuko/issues/18) reproduzidos a partir de uma clonagem limpa. |
 
-Abra o Kanban para trabalho diário, a linha do tempo para dependências de entrega e as issues para critérios e detalhes. Consulte [milestones](https://github.com/natliaraujo/Neuko/milestones), [regras de atualização](https://github.com/natliaraujo/Neuko/blob/main/docs/KANBAN.md) e [equipe e responsabilidades](Team.md).
+Confira o [roadmap versionado](https://github.com/natliaraujo/Neuko/blob/main/docs/ROADMAP.md) para os critérios e [issues prontas](https://github.com/users/natliaraujo/projects/1/views/4) para escolher trabalho. O [guia de issues e dependências](Issues-and-Dependencies.md) descreve como manter a fila com poucas dependências artificiais.

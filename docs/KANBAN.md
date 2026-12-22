@@ -1,21 +1,25 @@
 # Kanban e planejamento
 
-Acompanhe as issues nas visões de [Kanban](https://github.com/users/natliaraujo/projects/1/views/1), [linha do tempo](https://github.com/users/natliaraujo/projects/1/views/2), [entregas](https://github.com/users/natliaraujo/projects/1/views/3), [prontas](https://github.com/users/natliaraujo/projects/1/views/4), [em andamento](https://github.com/users/natliaraujo/projects/1/views/5) e [bloqueios](https://github.com/users/natliaraujo/projects/1/views/6). Todas usam os mesmos cartões. Os [milestones do repositório](https://github.com/natliaraujo/Neuko/milestones) agrupam o trabalho por incremento.
+As visões de [Kanban](https://github.com/users/natliaraujo/projects/1/views/1), [linha do tempo](https://github.com/users/natliaraujo/projects/1/views/2), [aceites](https://github.com/users/natliaraujo/projects/1/views/3), [prontas](https://github.com/users/natliaraujo/projects/1/views/4), [em andamento](https://github.com/users/natliaraujo/projects/1/views/5) e [bloqueios](https://github.com/users/natliaraujo/projects/1/views/6) compartilham os mesmos cartões. Os [milestones](https://github.com/natliaraujo/Neuko/milestones) organizam os incrementos. As datas dos cartões mostram a janela de trabalho pretendida dentro do marco.
 
 | Status | Uso |
 |---|---|
 | Backlog | Trabalho identificado que ainda depende de refinamento. |
-| Ready | Responsável de trilha, dependências, escopo e critério de conclusão estão claros. |
-| In Progress | Existe uma pessoa conduzindo a entrega. Limite sugerido de uma issue principal por pessoa, mais uma revisão em paralelo. |
+| Ready | O recorte pode começar com as entradas que já existem. Priorize P0 no incremento atual. |
+| In Progress | Uma pessoa conduz a execução. Limite sugerido de uma issue principal por pessoa, mais uma revisão em paralelo. |
 | In Review | PR ou evidência em revisão, com passos de reprodução. |
-| Blocked | Pré-requisito registrado na própria issue. Volta a Ready quando a condição for resolvida. |
-| Done | Evidência de conclusão está na issue ou no PR integrado. |
+| Blocked | Falta um pré-requisito obrigatório ou uma subissue para validar o aceite. Use a relação nativa ou a lista de subissues como referência. |
+| Done | Critérios comprovados e evidência vinculada na issue ou PR integrada. |
+
+## Papéis dos cartões
+
+**Execução** entrega um artefato ou comportamento testável. **Aceite** executa o percurso integrado e reúne a evidência. **Acompanhamento** consolida decisões ou subissues de uma frente de trabalho. Vincule a PR ao menor recorte que ela entrega. Registre no cartão de aceite a execução do conjunto, reaproveitando os testes já feitos nas subissues.
 
 ## Atualização diária
 
-1. Escolha um cartão Ready do incremento em curso, dando preferência aos P0 sem bloqueio.
-2. Use as relações da issue para identificar quem precisa revisar ou fornecer dependência.
-3. Vincule a PR à issue e atualize o status no Project. Traga comentários ou novas hipóteses que afetem outras trilhas para a própria issue.
-4. Feche a issue depois de integrar seus critérios. Em cartão de aceite de incremento, reúna links para as tarefas e evidências que já existem.
+1. Escolha um cartão Ready do incremento em curso e confirme a entrada que ele consome.
+2. Anote em **Coordenação em paralelo** a interface provisória, o stub ou o vetor que deixa a tarefa avançar.
+3. Ao encerrar um pré-requisito, revise as issues que ele bloqueava. Passe cada uma a Ready quando tiver as entradas indispensáveis.
+4. Vincule a PR, registre como reproduzir e atualize o status. Feche o cartão após comprovar os critérios.
 
-Os campos de prioridade e trilha ajudam na triagem. A data-alvo representa o limite de conclusão do recorte. O [roadmap](ROADMAP.md) explica o resultado de cada incremento e a [divisão da equipe](TEAM.md) indica as interfaces entre trilhas.
+[Roadmap](ROADMAP.md) · [Guia de issues](wiki/Issues-and-Dependencies.md) · [Equipe](TEAM.md)
