@@ -19,6 +19,8 @@ jobs:
           test -s docs/TEAM.md
           test -s docs/spec/BEHAVIOR.md
           test -s docs/spec/PROTOCOL-DRAFT.md
+          test -s docs/spec/INTEGRATION-DRAFT.md
+          test -s docs/spec/WINDOW-DRAFT.md
           test -s docs/wiki/Home.md
           test -s docs/wiki/_Sidebar.md
           bash -n scripts/publish-wiki.sh
@@ -37,6 +39,8 @@ jobs:
           if broken_links:
               raise SystemExit("\n".join(broken_links))
           PY
+      - name: Check integration contract examples
+        run: python3 verification/check_contract.py
       - name: Test endpoint snapshot, overrun and EEG payload in both profiles
         run: |
           sudo apt-get update

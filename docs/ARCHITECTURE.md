@@ -52,7 +52,7 @@ A ordem dos campos, endianness/bit order, framing elétrico/lógico, larguras, C
 
 Referências atuais: 500 SPS → 2 ms; clock comum atual 2,048 MHz → 4.096 ciclos por janela. Payload máximo bruto no pior perfil: 64 canais + 8 status = 72 × 24 = 1.728 bits; a 500 SPS, 864 kbit/s sem overhead.
 
-A estimativa documental de 2.160 ciclos para payload + uma releitura de um nó de placa e 1.936 ciclos restantes supõe 1 bit por ciclo. É somente ordem de grandeza, não garantia. Clock comum não é automaticamente baud/bit rate. Medir framing, CRC, endereço, turnaround, link enable/divisor e retry em simulação.
+O [orçamento da janela](spec/WINDOW-DRAFT.md) inclui consulta, quadro completo, turnaround, validação, timeout, reserva de retry e guarda para os dois perfis. O clock comum é a base da contagem de ciclos; `link_ce` determina a cadência das transferências na bancada. A issue #14 mede o tempo da integração.
 
 ## 7. Domínio de clock
 
@@ -66,7 +66,7 @@ Clock/reset comuns; configuração e endereço; entradas de amostra e auxiliares
 
 A fonte externa apresenta uma amostra coerente no evento comum. O endpoint responde a consultas para seu endereço e informa eventos locais de snapshot e transmissão. O concentrador associa respostas à janela em curso e preserva diagnósticos em separado da validade e dos dados agregados. O modelo independente verifica o contrato pela interface serial e explica o resultado de cada slot.
 
-Para a primeira simulação, a [proposta de contrato](spec/PROTOCOL-DRAFT.md) descreve sinais, perfis, formato de quadro, comportamento de retenção, retomada após falha e orçamento estimado. A [especificação de comportamento](spec/BEHAVIOR.md) define os resultados observáveis por requisito. [DECISIONS.md](spec/DECISIONS.md) registra o fechamento das escolhas que afetam interoperabilidade.
+O [percurso de integração](spec/INTEGRATION-DRAFT.md) identifica produtor, consumidor, borda e evidência de cada fronteira, da captura à publicação do conjunto. A [proposta de protocolo](spec/PROTOCOL-DRAFT.md) descreve a troca de quadros e a [especificação de comportamento](spec/BEHAVIOR.md) define os resultados observáveis por requisito. [DECISIONS.md](spec/DECISIONS.md) registra o fechamento das escolhas que afetam interoperabilidade.
 
 ## 10. Fronteiras para integração incremental
 

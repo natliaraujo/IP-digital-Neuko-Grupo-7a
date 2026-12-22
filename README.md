@@ -10,7 +10,7 @@ Repositório de desenvolvimento do CI Expert 2026/2027. O concentrador consulta 
 
 **[Issues](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/issues)** · **[Kanban e Roadmap](https://github.com/users/natliaraujo/projects/1)** · **[Milestones](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/milestones)** · **[Wiki](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/wiki)** · **[Contribuição](CONTRIBUTING.md)**
 
-O [contrato de trabalho](docs/spec/PROTOCOL-DRAFT.md) detalha a configuração proposta para simulação. Os [cenários de aceite](docs/spec/BEHAVIOR.md) orientam implementação, testes e revisão nos dois perfis. Consulte as [entregas funcionais](docs/ROADMAP.md) e escolha um recorte pronto no [backlog](docs/ISSUES_BACKLOG.md). Cada issue indica o que demonstrar para fechar. Use uma branch do repositório se tiver acesso de escrita, ou um fork.
+O [contrato de integração](docs/spec/INTEGRATION-DRAFT.md) acompanha uma janela de EEG da captura à publicação nos dois perfis. Ele reúne a [proposta de protocolo](docs/spec/PROTOCOL-DRAFT.md), o orçamento e os vetores de bancada. Os [cenários de aceite](docs/spec/BEHAVIOR.md) orientam implementação e testes. Consulte as [entregas funcionais](docs/ROADMAP.md) e escolha um recorte pronto no [backlog](docs/ISSUES_BACKLOG.md). Cada issue indica o que demonstrar para fechar. Use uma branch do repositório se tiver acesso de escrita, ou um fork.
 
 ## Objetivo e entrega
 

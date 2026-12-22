@@ -1,0 +1,29 @@
+{
+  "revision": "I00-bancada-1",
+  "eeg_query": "A5 01 01 00 00 C5 44",
+  "metadata_query": "A5 01 02 00 00 9C 14",
+  "metadata_reply": "A5 01 82 00 03 12 34 01 79 60",
+  "profiles": {
+    "A": {
+      "nodes": 4, "channels": 16, "aux": 2,
+      "eeg_frame": "A5 01 81 00 3C 00 00 00 00 01 10 00 00 10 00 01 10 00 02 10 00 03 10 00 04 10 00 05 10 00 06 10 00 07 10 00 08 10 00 09 10 00 0A 10 00 0B 10 00 0C 10 00 0D 10 00 0E 10 00 0F 02 A0 00 00 A0 00 01 5A EE",
+      "last_channel": "10030F", "last_status": "A00301",
+      "nominal_mask": "0F", "silent_node_1_mask": "0D"
+    },
+    "B": {
+      "nodes": 8, "channels": 8, "aux": 1,
+      "eeg_frame": "A5 01 81 00 21 00 00 00 00 01 10 00 00 10 00 01 10 00 02 10 00 03 10 00 04 10 00 05 10 00 06 10 00 07 01 A0 00 00 5F FE",
+      "last_channel": "100707", "last_status": "A00700",
+      "nominal_mask": "FF", "silent_node_1_mask": "FD"
+    }
+  },
+  "budget_cases": {
+    "columns": ["profile", "sps", "enable_period", "nominal", "with_retry_and_guard", "remaining"],
+    "rows": [
+      ["A", 500, 1, 2432, 3072, 1024], ["A", 500, 2, 4800, 6032, -1936],
+      ["A", 250, 1, 2432, 3072, 5120], ["A", 250, 2, 4800, 6032, 2160],
+      ["B", 500, 1, 3136, 3560, 536], ["B", 500, 2, 6144, 6944, -2848],
+      ["B", 250, 1, 3136, 3560, 4632], ["B", 250, 2, 6144, 6944, 1248]
+    ]
+  }
+}
