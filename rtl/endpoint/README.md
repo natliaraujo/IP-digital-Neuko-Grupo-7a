@@ -15,6 +15,24 @@ for converters in 2 1; do
 done
 ```
 
+## Corpo da resposta EEG
+
+`endpoint_eeg_payload` formata as saídas do snapshot em um barramento combinacional. O primeiro byte a ser transmitido fica na extremidade mais significativa. Na configuração provisória de [D03/D04](../../docs/spec/PROTOCOL-DRAFT.md), são 60 bytes no perfil A e 33 no B. As palavras de 24 bits seguem do canal zero ao último, depois vêm `AUX_COUNT` e os status em ordem de conversor. Uma amostra inválida preserva comprimento, sequência e diagnósticos e zera as palavras de canal e status.
+
+O bloco usa o snapshot existente como única memória de amostra. A issue #7 coloca o corpo entre cabeçalho e CRC e usa o deslocador para emitir o quadro completo. A bancada abaixo liga snapshot, montador e deslocador e confere cada byte do corpo recebido.
+
+```bash
+mkdir -p build
+for converters in 2 1; do
+  iverilog -g2012 -Wall -s endpoint_eeg_payload_tb \
+    -Pendpoint_eeg_payload_tb.CONVERTERS="$converters" \
+    -o "build/payload-$converters" \
+    rtl/endpoint/endpoint_{snapshot,eeg_payload,serial_shift}.sv \
+    verification/tb/endpoint_eeg_payload_tb.sv &&
+  vvp "build/payload-$converters" || exit 1
+done
+```
+
 ## Encerramento de resposta EEG na troca de janela
 
 `endpoint_serial_shift` serializa o barramento do quadro do bit mais significativo ao menos significativo. Arme com `start` somente quando `ready` estiver ativo. Mantenha o barramento estável enquanto o quadro estiver em curso. O receptor amostra `serial_tx` na subida de `clk` quando `link_ce` e `tx_enable` estão ativos.

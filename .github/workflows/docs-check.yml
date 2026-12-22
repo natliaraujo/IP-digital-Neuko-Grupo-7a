@@ -37,7 +37,7 @@ jobs:
           if broken_links:
               raise SystemExit("\n".join(broken_links))
           PY
-      - name: Test endpoint snapshot and overrun in both profiles
+      - name: Test endpoint snapshot, overrun and EEG payload in both profiles
         run: |
           sudo apt-get update
           sudo apt-get install -y iverilog
@@ -52,4 +52,10 @@ jobs:
               -o "/tmp/overrun-$converters" \
               rtl/endpoint/endpoint_{snapshot,serial_shift}.sv verification/tb/endpoint_overrun_tb.sv
             vvp "/tmp/overrun-$converters"
+            iverilog -g2012 -Wall -s endpoint_eeg_payload_tb \
+              -Pendpoint_eeg_payload_tb.CONVERTERS="$converters" \
+              -o "/tmp/payload-$converters" \
+              rtl/endpoint/endpoint_{snapshot,eeg_payload,serial_shift}.sv \
+              verification/tb/endpoint_eeg_payload_tb.sv
+            vvp "/tmp/payload-$converters"
           done
