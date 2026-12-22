@@ -1,0 +1,19 @@
+name: Documentation checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  markdown:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check required project documents
+        run: |
+          test -s README.md
+          test -s AGENTS.md
+          test -s docs/ARCHITECTURE.md
+          test -s docs/spec/REQUIREMENTS.md
+          test -s docs/spec/DECISIONS.md
+          test -s docs/ROADMAP.md
+          test -s docs/TEAM.md
