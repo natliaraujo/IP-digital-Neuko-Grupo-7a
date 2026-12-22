@@ -61,3 +61,9 @@ MVP: um único domínio síncrono; clock entra no bloco e não é gerado interna
 ## 8. Interfaces lógicas mínimas a fechar
 
 Clock/reset comuns; configuração e endereço; entradas de amostra e auxiliares do endpoint; `serial_rx`/`serial_tx`; indicadores de quadro emitido/recebido; contador; dados agregados; flags de CRC, timeout, lacuna, duplicidade, overrun e conjunto incompleto. Nomes, larguras e handshakes serão congelados na especificação v1.
+
+## 9. Dependências de integração
+
+A fonte externa apresenta uma amostra coerente no evento comum. O endpoint responde a consultas para seu endereço e informa eventos locais de snapshot e transmissão. O concentrador associa respostas à janela em curso e preserva diagnósticos em separado da validade e dos dados agregados. O modelo independente verifica o contrato pela interface serial e explica o resultado de cada slot.
+
+Para a primeira simulação, a [proposta de contrato](spec/PROTOCOL-DRAFT.md) descreve sinais, perfis, formato de quadro, comportamento de retenção, retomada após falha e orçamento estimado. A [especificação de comportamento](spec/BEHAVIOR.md) define os resultados observáveis por requisito. [DECISIONS.md](spec/DECISIONS.md) registra o fechamento das escolhas que afetam interoperabilidade.

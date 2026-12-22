@@ -1,30 +1,30 @@
-# Contribuição
+# Contribuindo com o Neuko
 
-## Branches
+Comece pelo [ambiente de desenvolvimento](docs/SETUP.md), [contrato em revisão](docs/spec/PROTOCOL-DRAFT.md) e [Kanban](docs/KANBAN.md). Use as [issues](https://github.com/natliaraujo/Neuko/issues) para escolher trabalho com critério de conclusão explícito. Registre na issue a intenção de contribuir e a trilha com quem precisa alinhar a mudança.
 
-- `feat/<issue>-<slug>` — funcionalidade.
-- `fix/<issue>-<slug>` — correção.
-- `test/<issue>-<slug>` — testes.
-- `docs/<issue>-<slug>` — documentação.
+## Fork, branch e commits
 
-## Commits
+1. Faça um fork do repositório público e clone o seu fork.
+2. Adicione o repositório original como `upstream` e traga `upstream/main` antes de abrir a branch.
+3. Use `feat/<issue>-<slug>`, `fix/<issue>-<slug>`, `test/<issue>-<slug>` ou `docs/<issue>-<slug>`.
+4. Faça commits pequenos. Use Conventional Commits, por exemplo `feat(endpoint): registrar snapshot`, `test(protocol): cobrir CRC inválido` ou `docs(spec): registrar política de captura`.
 
-Usar Conventional Commits: `feat(rtl): ...`, `fix(endpoint): ...`, `test(protocol): ...`, `docs(spec): ...`, `ci: ...`.
+```bash
+git remote add upstream https://github.com/natliaraujo/Neuko.git
+git fetch upstream
+git switch -c docs/1-contrato upstream/main
+```
 
 ## Pull requests
 
-Toda PR deve:
-- referenciar issue (`Closes #N` quando aplicável);
-- explicar escopo e decisões assumidas;
-- listar como testar e resultados observados;
-- incluir testes/assertions adequados;
-- atualizar documentação/decisões se o contrato mudou;
-- receber revisão de outro integrante da trilha ou da integração.
+Abra a PR para `natliaraujo/Neuko:main` a partir do seu fork. Relacione a issue com `Closes #N` quando a PR cumprir todos os critérios. Inclua objetivo, escopo, decisões usadas, comandos e evidências. Peça a revisão de outra pessoa da trilha. Mudanças em `rtl/common`, formato serial ou interfaces topo precisam de revisão de Natália e Noboru, com Matheus nos impactos de verificação.
 
-## Regras técnicas
+Leia o [registro D01–D11](docs/spec/DECISIONS.md) para distinguir parâmetros de trabalho de decisões aprovadas. Mantenha hipóteses de protótipo identificadas e parametrizadas. Documente como reproduzir os testes disponíveis. Use o [mapa de comportamento](docs/spec/BEHAVIOR.md) para citar o cenário validado. Deixe a automação funcional junto da entrega que ela verifica.
 
-- Não inventar larguras, CRC, baud rate, framing ou handshakes enquanto decisões estiverem pendentes.
-- Não usar o mesmo código RTL como modelo de referência independente.
-- Erro de aquisição nunca pode ser silencioso.
-- Não introduzir clocks gerados, PLL, CDC ou FIFO multi-amostra no MVP sem aprovação formal de mudança de escopo.
-- Não declarar signoff/fabricação sem ferramentas, PDK e evidência correspondentes.
+## Regras de arquitetura
+
+- Preserve A e B, associação canal/status e indicação de validade por janela.
+- Mantenha o modelo independente do RTL e CRC/timeout/continuidade observáveis.
+- Use um domínio síncrono e enable lógico. Mantenha um snapshot corrente por nó.
+- Consulte metadados após a coleta e somente com saldo comprovado.
+- Mantenha os guias da Wiki em `docs/wiki/` via PR. Veja a [publicação](docs/WIKI_INDEX.md).
